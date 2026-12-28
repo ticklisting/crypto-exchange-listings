@@ -41,7 +41,7 @@ def tidy(text: str) -> str:
             v = r[c] or ""
             if c.endswith("_url") and not re.fullmatch(r"https://[\w.-]+/[^\s\"'<>]*", v):
                 v = ""
-            elif v[:1] in "=+@\t" or (v[:1] == "-" and not re.fullmatch(r"-\d+(?:\.\d+)?", v)):
+            elif v and v[0] in "=+@\t" or (v[:1] == "-" and not re.fullmatch(r"-\d+(?:\.\d+)?", v)):
                 v = "'" + v
             row.append(v)
         w.writerow(row)
