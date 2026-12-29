@@ -5,7 +5,7 @@ price did in the first minute, five minutes, hour and day. Renewed every day. Ke
 and trades them on your own exchange account, on a server it rents, sets up and runs for you.
 
 <!-- state -->
-**4,636 posts**, the newest of 2026-12-24 07:00 UTC. Updated 28 December 2026.
+**4,639 posts**, the newest of 2026-12-29 04:52 UTC. Updated 29 December 2026.
 <!-- /state -->
 
 ## Latest listings
@@ -13,6 +13,8 @@ and trades them on your own exchange account, on a server it rents, sets up and 
 <!-- listings -->
 | Time (UTC) | Exchange | Coins | Market | Details |
 |---|---|---|---|---|
+| 2026-12-29 04:52 | Upbit | ICNT | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-icnt-2026-12-29/) |
+| 2026-12-29 04:52 | Upbit | MAGMA, FRAX | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/) |
 | 2026-12-24 02:20 | Hyperliquid | ZXMR | spot | [page](https://ticklisting.com/listings/hyperliquid-listing-spot-zxmr-2026-12-24/) |
 | 2026-12-24 01:37 | Bithumb | NOT | spot | [page](https://ticklisting.com/listings/bithumb-listing-spot-not-2026-12-24/) |
 | 2026-12-23 07:56 | Bithumb | DGAI | spot | [page](https://ticklisting.com/listings/bithumb-listing-spot-dgai-2026-12-23/) |
@@ -31,8 +33,6 @@ and trades them on your own exchange account, on a server it rents, sets up and 
 | 2026-12-07 07:30 | Upbit | SAPIEN | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-sapien-2026-12-07/) |
 | 2026-12-07 07:10 | Upbit | STRK | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-strk-2026-12-07/) |
 | 2026-12-04 21:29 | Hyperliquid | BACKKK | spot | [page](https://ticklisting.com/listings/hyperliquid-listing-spot-backkk-2026-12-04/) |
-| 2026-12-04 04:22 | Upbit | STABLE, OUSD, FDUSD | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-fdusd-ousd-stable-2026-12-04/) |
-| 2026-12-03 07:55 | Hyperliquid | DIAM | spot | [page](https://ticklisting.com/listings/hyperliquid-listing-spot-diam-2026-12-03/) |
 <!-- /listings -->
 
 ## Latest delistings
@@ -74,8 +74,8 @@ and trades them on your own exchange account, on a server it rents, sets up and 
 <!-- counts -->
 | Exchange | Listings | Delistings | All posts | First post |
 |---|---|---|---|---|
-| Upbit | 308 | 48 | 421 | 2018-01-30 |
-| Bithumb | 312 | 80 | 585 | 2018-04-03 |
+| Upbit | 310 | 48 | 423 | 2018-01-30 |
+| Bithumb | 312 | 80 | 586 | 2018-04-03 |
 | Binance | 876 | 96 | 1,843 | 2017-10-16 |
 | Binance Alpha | 589 | 14 | 979 | 2025-01-03 |
 | Coinbase | 361 | 35 | 590 | 2018-08-07 |
