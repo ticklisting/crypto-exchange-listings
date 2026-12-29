@@ -12,6 +12,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from statistics import median
 
 HERE = Path(__file__).parent
 SITE = "https://ticklisting.com/listings/"
@@ -80,6 +81,28 @@ def counts(rows: list[dict]) -> str:
     return "\n".join(out)
 
 
+# which rows make one line of the price table: name, exchange, market, only coins that got a Korean won market
+GROUPS = [("Upbit, Korean won market", "upbit", None, True), ("Bithumb", "bithumb", None, None), ("Binance spot", "binance", "spot", None), ("Binance futures", "binance", "perp", None),
+          ("Coinbase", "coinbase", None, None), ("Robinhood", "robinhood", None, None), ("Binance Alpha", "binance-alpha", None, None), ("Hyperliquid", "hyperliquid", None, None)]
+SPANS = [("extreme_1m_pct", "Highest in the first minute"), ("change_1m_pct", "After a minute"), ("change_1h_pct", "After an hour"), ("change_24h_pct", "After a day")]
+
+
+def price_table(rows: list[dict]) -> str:
+    """The median move after a listing, one line per exchange: only coins that had a price before the notice."""
+    out = ["| Exchange | Coins | " + " | ".join(n for _, n in SPANS) + " |", "|---|---|" + "---|" * len(SPANS)]
+    for name, venue, market, won in GROUPS:
+        mine = [r for r in rows if r["kind"] == "listing" and r["exchange"] == venue and (market is None or r["market"] == market)
+                and (not won or r["won_market"] in ("1", "true", "yes")) and r["counted_from"] == "last_price_before" and r["extreme_1m_pct"] != ""]
+        if len(mine) < 10:
+            continue
+        cells = []
+        for c, _ in SPANS:
+            v = [float(r[c]) for r in mine if r[c] != ""]
+            cells.append(f"{round(median(v), 1) + 0.0:+.1f}%" if len(v) >= 10 else "")
+        out.append(f"| {name} | {len(mine)} | " + " | ".join(cells) + " |")
+    return "\n".join(out)
+
+
 def put(readme: str, name: str, body: str) -> str:
     new, n = re.subn(rf"(<!-- {name} -->\n).*?(<!-- /{name} -->)", lambda m: f"{m.group(1)}{body}\n{m.group(2)}", readme, flags=re.S)
     if n != 1:
@@ -118,11 +141,13 @@ def main() -> None:
     rows, before = keep("archive.csv", archive, COLUMNS, 1000, 0.98)
     if moves is not None:
         keep("moves.csv", moves, MOVES, 300, 0.8)  # twelve months: a busy month may leave it
+    priced = rows_of((HERE / "data" / "moves.csv").read_text(encoding="utf-8"), MOVES)
     readme = HERE / "README.md"
     s = readme.read_text(encoding="utf-8")
     now = datetime.now(timezone.utc)
     newest = max(r["announced_at"] for r in rows)
     s = put(s, "state", f"**{len(rows):,} posts**, the newest of {newest[:16].replace('T', ' ')} UTC. Updated {now.day} {now:%B %Y}.")
+    s = put(s, "prices", price_table(priced))
     s = put(s, "listings", table(rows, "listing"))
     s = put(s, "delistings", table(rows, "delisting"))
     s = put(s, "counts", counts(rows))

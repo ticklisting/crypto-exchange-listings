@@ -2,11 +2,33 @@
 
 New coin listings and delistings announced by Upbit, Bithumb, Binance, Binance Alpha, Coinbase, Robinhood and Hyperliquid: when each was announced, and what the
 price did in the first minute, five minutes, hour and day. Renewed every day. Kept by [TickListing](https://ticklisting.com), a service that detects exchange listings
-and trades them on your own exchange account, on a server it rents, sets up and runs for you.
+and trades them on your own exchange account, from a trading server that it rents, sets up and runs for you.
 
 <!-- state -->
 **4,639 posts**, the newest of 2026-12-29 04:52 UTC. Updated 29 December 2026.
 <!-- /state -->
+
+## How much does a coin rise after a listing?
+
+Median over the last twelve months, against the last trade before the exchange's notice. Half of the coins did more, half less.
+
+<!-- prices -->
+| Exchange | Coins | Highest in the first minute | After a minute | After an hour | After a day |
+|---|---|---|---|---|---|
+| Upbit, Korean won market | 84 | +29.0% | +19.8% | +27.4% | +6.5% |
+| Bithumb | 91 | +10.4% | +6.8% | +5.1% | +0.5% |
+| Binance spot | 27 | +10.6% | +4.9% | +3.8% | -0.3% |
+| Binance futures | 26 | +10.9% | +5.9% | +8.5% | +0.4% |
+| Coinbase | 36 | +2.7% | +1.6% | +1.0% | +0.7% |
+| Robinhood | 28 | +1.4% | +0.4% | -0.3% | +1.0% |
+| Binance Alpha | 20 | +1.2% | +0.1% | +0.9% | -0.3% |
+| Hyperliquid | 17 | +0.3% | +0.1% | +0.4% | +1.4% |
+<!-- /prices -->
+
+"Highest in the first minute" is a price that was there for a moment, not what a buyer took home. The same for every second, and what is left for somebody who buys by hand:
+[which exchange moves a coin most](https://ticklisting.com/answers/which-exchange-listing-moves-price-most/), [is it too late to buy after a listing?](https://ticklisting.com/answers/is-it-too-late-to-buy-after-a-listing/),
+[how fast a listing bot has to be](https://ticklisting.com/how-fast-does-a-listing-bot-need-to-be/).
+The first tenth of a second, second, ten seconds and minute have tables of their own: [after an Upbit listing](https://github.com/ticklisting/upbit-listing-price-first-seconds), [after a Binance delisting](https://github.com/ticklisting/binance-delisting-price-first-seconds).
 
 ## Latest listings
 
@@ -94,8 +116,9 @@ and trades them on your own exchange account, on a server it rents, sets up and 
 | `announced_at` | when the post came out, UTC |
 | `time_from` | whose clock that is: `detected` = a program that saw the post appear, `exchange` = the exchange's own stamp, `first_report` = the first public report found, which can be late |
 | `measured_on`, `measured_symbol` | the one public market the price was read on; empty = no market to measure |
-| `counted_from` | `last_price_before` the post, or `first_trades`: the market opened with the post, so the average price of its first $10,000 traded |
+| `counted_from` | `last_price_before` the post, or `first_trades`: the market opened with the post, so the average price of its first $10,000 traded (where less was traded in the first minute, the row has no price fields) |
 | `extreme_1m_pct` … `extreme_24h_pct` | the furthest point in the usual direction within 1 minute, 5 minutes, 1 hour, 24 hours: the highest for a listing, the lowest for a delisting |
+| (the clock of all of them) | they start when our own detector saw the post, the time in `announced_at`; where it did not see it, at the exchange's own stamp, which can lie up to three seconds before that time. For Bithumb's listings and Upbit's delistings the old price is the one two seconds before the start, because the market there often moves first. A first minute never holds a price from after its sixtieth second; where only minute candles are public it can be empty |
 | `change_1m_pct` … `change_24h_pct` | where the price stood at the end of that time; negative = lower than before |
 | `official_url`, `page_url` | the exchange's own post (empty when there is no working link), and the page with the chart |
 
