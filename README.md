@@ -16,10 +16,10 @@ Median over the last twelve months, against the last trade before the exchange's
 | Exchange | Coins | Highest in the first minute | After a minute | After an hour | After a day |
 |---|---|---|---|---|---|
 | Upbit, Korean won market | 84 | +29.0% | +19.8% | +27.4% | +6.9% |
-| Bithumb | 91 | +10.8% | +7.0% | +5.1% | +1.0% |
+| Bithumb | 92 | +10.6% | +6.9% | +5.1% | +0.8% |
 | Binance spot | 27 | +10.6% | +4.9% | +3.8% | -0.3% |
-| Binance futures | 26 | +10.9% | +5.9% | +8.5% | +0.4% |
-| Coinbase | 36 | +2.7% | +1.6% | +1.0% | +0.7% |
+| Binance futures | 27 | +8.3% | +3.0% | +7.3% | +0.1% |
+| Coinbase | 38 | +2.6% | +1.4% | +0.8% | +0.7% |
 | Robinhood | 22 | +1.2% | +0.3% | -0.5% | -0.3% |
 | Binance Alpha | 20 | +1.2% | +0.1% | +0.9% | -0.3% |
 | Hyperliquid | 17 | +0.3% | +0.1% | +0.4% | +1.4% |
