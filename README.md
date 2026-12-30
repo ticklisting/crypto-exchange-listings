@@ -5,7 +5,7 @@ price did in the first minute, five minutes, hour and day. Renewed every day. Ke
 and trades them on your own exchange account, from a trading server that it rents, sets up and runs for you.
 
 <!-- state -->
-**4,660 posts**, the newest of 2026-12-29 08:57 UTC. Updated 30 December 2026.
+**4,634 posts**, the newest of 2026-12-29 05:30 UTC. Updated 30 December 2026.
 <!-- /state -->
 
 ## How much does a coin rise after a listing?
@@ -16,11 +16,11 @@ Median over the last twelve months, against the last trade before the exchange's
 | Exchange | Coins | Highest in the first minute | After a minute | After an hour | After a day |
 |---|---|---|---|---|---|
 | Upbit, Korean won market | 84 | +29.0% | +19.8% | +27.4% | +6.9% |
-| Bithumb | 92 | +10.6% | +6.7% | +5.1% | +0.8% |
+| Bithumb | 91 | +10.8% | +7.0% | +5.1% | +1.0% |
 | Binance spot | 27 | +10.6% | +4.9% | +3.8% | -0.3% |
 | Binance futures | 26 | +10.9% | +5.9% | +8.5% | +0.4% |
 | Coinbase | 36 | +2.7% | +1.6% | +1.0% | +0.7% |
-| Robinhood | 28 | +1.4% | +0.4% | -0.3% | +1.0% |
+| Robinhood | 22 | +1.2% | +0.3% | -0.5% | -0.3% |
 | Binance Alpha | 20 | +1.2% | +0.1% | +0.9% | -0.3% |
 | Hyperliquid | 17 | +0.3% | +0.1% | +0.4% | +1.4% |
 <!-- /prices -->
@@ -96,12 +96,12 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 <!-- counts -->
 | Exchange | Listings | Delistings | All posts | First post |
 |---|---|---|---|---|
-| Upbit | 310 | 48 | 427 | 2018-01-30 |
+| Upbit | 310 | 48 | 423 | 2018-01-30 |
 | Bithumb | 313 | 80 | 587 | 2018-04-03 |
-| Binance | 876 | 96 | 1,843 | 2017-10-16 |
-| Binance Alpha | 589 | 14 | 979 | 2025-01-03 |
-| Coinbase | 361 | 35 | 606 | 2018-08-07 |
-| Robinhood | 67 | 0 | 88 | 2024-12-19 |
+| Binance | 875 | 96 | 1,832 | 2017-10-16 |
+| Binance Alpha | 589 | 14 | 981 | 2025-01-03 |
+| Coinbase | 364 | 35 | 593 | 2018-08-07 |
+| Robinhood | 53 | 0 | 88 | 2024-12-19 |
 | Hyperliquid | 130 | 0 | 130 | 2024-12-10 |
 <!-- /counts -->
 

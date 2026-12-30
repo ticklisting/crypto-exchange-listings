@@ -1,24 +1,4 @@
 id,venue,kind,market,tickers,announced_at,official_url,page_url
-coinbase-trading-end-spot-noice-2026-12-29,coinbase,trading-end,spot,NOICE,2026-12-29T08:57:56.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-noice-2026-12-29/
-coinbase-trading-end-spot-honey-2026-12-29,coinbase,trading-end,spot,HONEY,2026-12-29T08:57:54.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-honey-2026-12-29/
-coinbase-trading-end-spot-shdw-2026-12-29,coinbase,trading-end,spot,SHDW,2026-12-29T08:57:51.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-shdw-2026-12-29/
-coinbase-trading-end-spot-as-2026-12-29,coinbase,trading-end,spot,AS,2026-12-29T08:57:49.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-as-2026-12-29/
-coinbase-trading-end-spot-axis-2026-12-29,coinbase,trading-end,spot,AXIS,2026-12-29T08:57:47.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-axis-2026-12-29/
-coinbase-trading-end-spot-voxel-2026-12-29,coinbase,trading-end,spot,VOXEL,2026-12-29T08:57:45.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-voxel-2026-12-29/
-coinbase-trading-end-spot-gfi-2026-12-29,coinbase,trading-end,spot,GFI,2026-12-29T08:57:36.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-gfi-2026-12-29/
-coinbase-trading-end-spot-inv-2026-12-29,coinbase,trading-end,spot,INV,2026-12-29T08:57:33.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-inv-2026-12-29/
-coinbase-trading-end-spot-aergo-2026-12-29,coinbase,trading-end,spot,AERGO,2026-12-29T08:57:31.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-aergo-2026-12-29/
-coinbase-trading-end-spot-00-2026-12-29,coinbase,trading-end,spot,00,2026-12-29T08:57:29.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-00-2026-12-29/
-coinbase-trading-end-spot-mog-2026-12-29,coinbase,trading-end,spot,MOG,2026-12-29T08:57:27.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-mog-2026-12-29/
-coinbase-trading-end-spot-blur-2026-12-29,coinbase,trading-end,spot,BLUR,2026-12-29T08:57:25.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-blur-2026-12-29/
-coinbase-trading-end-spot-high-2026-12-29,coinbase,trading-end,spot,HIGH,2026-12-29T08:57:22.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-high-2026-12-29/
-coinbase-trading-end-spot-a8-2026-12-29,coinbase,trading-end,spot,A8,2026-12-29T08:57:20.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-a8-2026-12-29/
-coinbase-trading-end-spot-dolo-2026-12-29,coinbase,trading-end,spot,DOLO,2026-12-29T08:57:18.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-dolo-2026-12-29/
-coinbase-trading-end-spot-pnu-2026-12-29,coinbase,trading-end,spot,PNU,2026-12-29T08:57:16.000Z,,https://ticklisting.com/listings/coinbase-trading-end-spot-pnu-2026-12-29/
-upbit-trading-end-spot-waves-2026-12-29,upbit,trading-end,spot,WAVES,2026-12-29T08:57:14.000Z,,https://ticklisting.com/listings/upbit-trading-end-spot-waves-2026-12-29/
-upbit-trading-end-spot-cvc-2026-12-29,upbit,trading-end,spot,CVC,2026-12-29T08:57:11.000Z,,https://ticklisting.com/listings/upbit-trading-end-spot-cvc-2026-12-29/
-upbit-trading-end-spot-aht-2026-12-29,upbit,trading-end,spot,AHT,2026-12-29T08:57:07.000Z,,https://ticklisting.com/listings/upbit-trading-end-spot-aht-2026-12-29/
-upbit-trading-end-spot-init-2026-12-29,upbit,trading-end,spot,INIT,2026-12-29T08:57:05.000Z,,https://ticklisting.com/listings/upbit-trading-end-spot-init-2026-12-29/
 bithumb-listing-spot-dia-2026-12-29,bithumb,listing,spot,DIA,2026-12-29T05:30:57.740Z,https://feed.bithumb.com/notice/1656484,https://ticklisting.com/listings/bithumb-listing-spot-dia-2026-12-29/
 upbit-listing-spot-icnt-2026-12-29,upbit,listing,spot,ICNT,2026-12-29T04:52:50.033Z,https://upbit.com/service_center/notice?id=da605a46-427d-4460-bc72-72cd3de1f005,https://ticklisting.com/listings/upbit-listing-spot-icnt-2026-12-29/
 upbit-listing-spot-frax-magma-2026-12-29,upbit,listing,spot,MAGMA FRAX,2026-12-29T04:52:48.387Z,https://upbit.com/service_center/notice?id=b99b3d4f-4312-4036-a501-10f7ef347ec0,https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/
@@ -56,13 +36,10 @@ binance-trading-end-perp-lyn-2026-12-17,binance,trading-end,perp,LYN,2026-12-17T
 binance-trading-end-perp-gua-2026-12-17,binance,trading-end,perp,GUA,2026-12-17T05:00:05.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-gua-2026-12-17/
 bithumb-listing-spot-gen-2026-12-17,bithumb,listing,spot,GEN,2026-12-17T03:15:53.489Z,https://feed.bithumb.com/notice/1656260,https://ticklisting.com/listings/bithumb-listing-spot-gen-2026-12-17/
 upbit-listing-spot-aeon-cookie-not-2026-12-17,upbit,listing,spot,NOT AEON COOKIE,2026-12-17T02:30:05.941Z,https://upbit.com/service_center/notice?id=a89a6455-4527-4a48-a36b-ced8f362c9b8,https://ticklisting.com/listings/upbit-listing-spot-aeon-cookie-not-2026-12-17/
+binance-trading-end-spot-pnut-2026-12-16,binance,trading-end,spot,PNUT,2026-12-16T05:00:05.000Z,,https://ticklisting.com/listings/binance-trading-end-spot-pnut-2026-12-16/
 binance-trading-end-perp-pnut-2026-12-16,binance,trading-end,perp,PNUT,2026-12-16T05:00:05.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-pnut-2026-12-16/
 bithumb-delisting-watch-spot-pumpbtc-2026-12-16,bithumb,delisting-watch,spot,PUMPBTC,2026-12-16T02:00:00.443Z,,https://ticklisting.com/listings/bithumb-delisting-watch-spot-pumpbtc-2026-12-16/
-binance-trading-end-spot-pnut-2026-12-15,binance,trading-end,spot,PNUT,2026-12-15T17:15:33.000Z,,https://ticklisting.com/listings/binance-trading-end-spot-pnut-2026-12-15/
 binance-delisting-spot-pnut-2026-12-15,binance,delisting,spot,PNUT,2026-12-15T17:13:04.803Z,https://www.binance.com/en/support/announcement/detail/22be6a6edc4a482987fb477e2d33b6da,https://ticklisting.com/listings/binance-delisting-spot-pnut-2026-12-15/
-binance-trading-end-perp-gua-2026-12-15,binance,trading-end,perp,GUA,2026-12-15T11:19:06.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-gua-2026-12-15/
-binance-trading-end-perp-lyn-2026-12-15,binance,trading-end,perp,LYN,2026-12-15T11:19:04.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-lyn-2026-12-15/
-binance-trading-end-perp-pnut-2026-12-15,binance,trading-end,perp,PNUT,2026-12-15T11:19:01.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-pnut-2026-12-15/
 binance-delisting-perp-gua-lyn-pnut-2026-12-15,binance,delisting,perp,PNUT LYN GUA,2026-12-15T11:14:52.057Z,https://www.binance.com/en/support/announcement/detail/5509303d02154d9295146ce0a4a3177f,https://ticklisting.com/listings/binance-delisting-perp-gua-lyn-pnut-2026-12-15/
 upbit-listing-spot-bank-bnb-zest-2026-12-15,upbit,listing,spot,BNB BANK ZEST,2026-12-15T02:23:23.048Z,https://upbit.com/service_center/notice?id=852ee289-6588-4575-8a5b-8f597b994204,https://ticklisting.com/listings/upbit-listing-spot-bank-bnb-zest-2026-12-15/
 bithumb-listing-spot-meme-qnt-2026-12-15,bithumb,listing,spot,MEME QNT,2026-12-15T01:51:12.246Z,https://feed.bithumb.com/notice/1656182,https://ticklisting.com/listings/bithumb-listing-spot-meme-qnt-2026-12-15/
@@ -81,12 +58,6 @@ bithumb-listing-spot-strn-2026-12-09,bithumb,listing,spot,STRN,2026-12-09T06:21:
 coinbase-delisting-spot-00-aergo-gfi-inv-1more-78ec525c-2026-12-08,coinbase,delisting,spot,GFI AERGO VOXEL 00 INV,2026-12-08T17:09:08.685Z,,https://ticklisting.com/listings/coinbase-delisting-spot-00-aergo-gfi-inv-1more-78ec525c-2026-12-08/
 upbit-delisting-watch-spot-aht-2026-12-08,upbit,delisting-watch,spot,AHT,2026-12-08T07:00:02.000Z,https://upbit.com/service_center/notice?id=85cd2fea-c882-4ea1-ab69-c0d12bfe7b6e,https://ticklisting.com/listings/upbit-delisting-watch-spot-aht-2026-12-08/
 binance-alpha-listing-alpha-strn-2026-12-08,binance-alpha,listing,alpha,STRN,2026-12-08T05:01:09.818Z,,https://ticklisting.com/listings/binance-alpha-listing-alpha-strn-2026-12-08/
-binance-trading-end-perp-hei-2026-12-08,binance,trading-end,perp,HEI,2026-12-08T03:14:31.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-hei-2026-12-08/
-binance-trading-end-perp-movr-2026-12-08,binance,trading-end,perp,MOVR,2026-12-08T03:14:28.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-movr-2026-12-08/
-binance-trading-end-spot-movr-2026-12-08,binance,trading-end,spot,MOVR,2026-12-08T03:12:16.000Z,,https://ticklisting.com/listings/binance-trading-end-spot-movr-2026-12-08/
-binance-trading-end-spot-hei-2026-12-08,binance,trading-end,spot,HEI,2026-12-08T03:12:14.000Z,,https://ticklisting.com/listings/binance-trading-end-spot-hei-2026-12-08/
-binance-trading-end-spot-gns-2026-12-08,binance,trading-end,spot,GNS,2026-12-08T03:12:12.000Z,,https://ticklisting.com/listings/binance-trading-end-spot-gns-2026-12-08/
-binance-trading-end-spot-glmr-2026-12-08,binance,trading-end,spot,GLMR,2026-12-08T03:12:10.000Z,,https://ticklisting.com/listings/binance-trading-end-spot-glmr-2026-12-08/
 binance-delisting-spot-glmr-gns-hei-movr-2026-12-08,binance,delisting,spot,GLMR GNS HEI MOVR,2026-12-08T03:00:12.863Z,https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de,https://ticklisting.com/listings/binance-delisting-spot-glmr-gns-hei-movr-2026-12-08/
 bithumb-listing-spot-fhe-2026-12-07,bithumb,listing,spot,FHE,2026-12-07T08:28:09.626Z,https://feed.bithumb.com/notice/1656056,https://ticklisting.com/listings/bithumb-listing-spot-fhe-2026-12-07/
 upbit-listing-spot-sapien-2026-12-07,upbit,listing,spot,SAPIEN,2026-12-07T07:30:03.243Z,https://upbit.com/service_center/notice?id=f47692a0-e124-4271-b328-c5a89ea213a8,https://ticklisting.com/listings/upbit-listing-spot-sapien-2026-12-07/
@@ -136,8 +107,8 @@ upbit-delisting-watch-spot-waves-2026-11-10,upbit,delisting-watch,spot,WAVES,202
 hyperliquid-listing-spot-xmr2-2026-11-10,hyperliquid,listing,spot,XMR2,2026-11-10T09:25:50.000Z,https://app.hyperliquid.xyz/trade/XMR2/USDC,https://ticklisting.com/listings/hyperliquid-listing-spot-xmr2-2026-11-10/
 bithumb-listing-spot-cards-hype-2026-11-10,bithumb,listing,spot,HYPE CARDS,2026-11-10T05:13:54.556Z,https://feed.bithumb.com/notice/1655585,https://ticklisting.com/listings/bithumb-listing-spot-cards-hype-2026-11-10/
 upbit-listing-spot-hype-2026-11-10,upbit,listing,spot,HYPE,2026-11-10T04:50:01.195Z,https://upbit.com/service_center/notice?id=02136cab-bd50-483a-8c99-39f0cdc4ab33,https://ticklisting.com/listings/upbit-listing-spot-hype-2026-11-10/
-robinhood-listing-spot-orbio-2026-11-09,robinhood,listing,spot,ORBIO,2026-11-09T21:54:49.971Z,,https://ticklisting.com/listings/robinhood-listing-spot-orbio-2026-11-09/
-robinhood-listing-spot-hmm-2026-11-06,robinhood,listing,spot,HMM,2026-11-06T19:01:02.009Z,,https://ticklisting.com/listings/robinhood-listing-spot-hmm-2026-11-06/
+robinhood-roadmap-spot-orbio-2026-11-09,robinhood,roadmap,spot,ORBIO,2026-11-09T21:54:49.971Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-orbio-2026-11-09/
+robinhood-roadmap-spot-hmm-2026-11-06,robinhood,roadmap,spot,HMM,2026-11-06T19:01:02.009Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-hmm-2026-11-06/
 coinbase-listing-spot-cards-2026-11-06,coinbase,listing,spot,CARDS,2026-11-06T16:57:41.829Z,https://x.com/CoinbaseAssets/status/2118749675784155175,https://ticklisting.com/listings/coinbase-listing-spot-cards-2026-11-06/
 upbit-delisting-spot-hbd-2026-11-06,upbit,delisting,spot,HBD,2026-11-06T06:00:02.538Z,https://upbit.com/service_center/notice?id=ae442e57-e6a1-47eb-9706-79b995cf8b6f,https://ticklisting.com/listings/upbit-delisting-spot-hbd-2026-11-06/
 upbit-delisting-spot-dnt-2026-11-06,upbit,delisting,spot,DNT,2026-11-06T06:00:01.384Z,https://upbit.com/service_center/notice?id=038efe77-d055-4799-a72f-8c30e707d4c7,https://ticklisting.com/listings/upbit-delisting-spot-dnt-2026-11-06/
@@ -145,16 +116,16 @@ hyperliquid-listing-spot-qtc-2026-11-05,hyperliquid,listing,spot,QTC,2026-11-05T
 bithumb-delisting-spot-fet-2026-11-05,bithumb,delisting,spot,FET,2026-11-05T07:00:01.000Z,https://feed.bithumb.com/notice/1655523,https://ticklisting.com/listings/bithumb-delisting-spot-fet-2026-11-05/
 bithumb-listing-spot-magma-2026-11-05,bithumb,listing,spot,MAGMA,2026-11-05T06:50:40.904Z,https://feed.bithumb.com/notice/1655524,https://ticklisting.com/listings/bithumb-listing-spot-magma-2026-11-05/
 upbit-listing-spot-cards-2026-11-05,upbit,listing,spot,CARDS,2026-11-05T06:03:04.600Z,https://upbit.com/service_center/notice?id=f519b4f2-d7a9-4d8d-84c4-e9db8405829d,https://ticklisting.com/listings/upbit-listing-spot-cards-2026-11-05/
-robinhood-listing-spot-stonkbroker-2026-11-04,robinhood,listing,spot,STONKBROKER,2026-11-04T14:37:43.597Z,,https://ticklisting.com/listings/robinhood-listing-spot-stonkbroker-2026-11-04/
+robinhood-roadmap-spot-stonkbroker-2026-11-04,robinhood,roadmap,spot,STONKBROKER,2026-11-04T14:37:43.597Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-stonkbroker-2026-11-04/
 coinbase-roadmap-spot-cards-2026-11-03,coinbase,roadmap,spot,CARDS,2026-11-03T22:08:51.494Z,https://x.com/CoinbaseAssets/status/2117740818437898260,https://ticklisting.com/listings/coinbase-roadmap-spot-cards-2026-11-03/
 bithumb-delisting-watch-spot-recall-2026-10-30,bithumb,delisting-watch,spot,RECALL,2026-10-30T22:30:01.000Z,https://feed.bithumb.com/notice/1655481,https://ticklisting.com/listings/bithumb-delisting-watch-spot-recall-2026-10-30/
 hyperliquid-listing-spot-one-2026-10-30,hyperliquid,listing,spot,ONE,2026-10-30T08:20:51.000Z,https://app.hyperliquid.xyz/trade/ONE/USDC,https://ticklisting.com/listings/hyperliquid-listing-spot-one-2026-10-30/
 upbit-delisting-spot-blur-2026-10-30,upbit,delisting,spot,BLUR,2026-10-30T07:00:01.287Z,https://upbit.com/service_center/notice?id=955880118,https://ticklisting.com/listings/upbit-delisting-spot-blur-2026-10-30/
 bithumb-delisting-spot-blur-core-2026-10-30,bithumb,delisting,spot,BLUR CORE,2026-10-30T07:00:00.367Z,https://feed.bithumb.com/notice/1655480,https://ticklisting.com/listings/bithumb-delisting-spot-blur-core-2026-10-30/
 binance-listing-spot-predict-2026-10-29,binance,listing,spot,PREDICT,2026-10-29T11:48:54.768Z,https://www.binance.com/en/support/announcement/detail/a259777ee4104befa3daba5c1eadc7b5,https://ticklisting.com/listings/binance-listing-spot-predict-2026-10-29/
-robinhood-listing-spot-ai-2026-10-28,robinhood,listing,spot,AI,2026-10-28T18:50:14.665Z,,https://ticklisting.com/listings/robinhood-listing-spot-ai-2026-10-28/
-robinhood-listing-spot-priors-2026-10-28,robinhood,listing,spot,PRIORS,2026-10-28T18:50:13.447Z,,https://ticklisting.com/listings/robinhood-listing-spot-priors-2026-10-28/
-robinhood-listing-spot-torch-2026-10-28,robinhood,listing,spot,TORCH,2026-10-28T18:44:08.871Z,,https://ticklisting.com/listings/robinhood-listing-spot-torch-2026-10-28/
+robinhood-roadmap-spot-ai-2026-10-28,robinhood,roadmap,spot,AI,2026-10-28T18:50:14.665Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-ai-2026-10-28/
+robinhood-roadmap-spot-priors-2026-10-28,robinhood,roadmap,spot,PRIORS,2026-10-28T18:50:13.447Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-priors-2026-10-28/
+robinhood-roadmap-spot-torch-2026-10-28,robinhood,roadmap,spot,TORCH,2026-10-28T18:44:08.871Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-torch-2026-10-28/
 coinbase-listing-spot-stable-2026-10-27,coinbase,listing,spot,STABLE,2026-10-27T15:50:31.021Z,https://x.com/CoinbaseAssets/status/2115108890694111532,https://ticklisting.com/listings/coinbase-listing-spot-stable-2026-10-27/
 upbit-listing-spot-nil-2026-10-27,upbit,listing,spot,NIL,2026-10-27T07:30:01.038Z,https://upbit.com/service_center/notice?id=567352085,https://ticklisting.com/listings/upbit-listing-spot-nil-2026-10-27/
 hyperliquid-listing-perp-xten-2026-10-27,hyperliquid,listing,perp,XTEN,2026-10-27T06:41:22.000Z,https://app.hyperliquid.xyz/trade/XTEN,https://ticklisting.com/listings/hyperliquid-listing-perp-xten-2026-10-27/
@@ -175,8 +146,6 @@ coinbase-delisting-spot-forth-2026-10-22,coinbase,delisting,spot,FORTH,2026-10-2
 bithumb-listing-spot-at-2026-10-21,bithumb,listing,spot,AT,2026-10-21T11:46:56.966Z,https://feed.bithumb.com/notice/1655312,https://ticklisting.com/listings/bithumb-listing-spot-at-2026-10-21/
 binance-alpha-trading-start-alpha-axis-2026-10-21,binance-alpha,trading-start,alpha,AXIS,2026-10-21T11:00:06.054Z,https://www.binance.com/en/alpha/base/0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-axis-2026-10-21/
 upbit-listing-spot-axis-2026-10-21,upbit,listing,spot,AXIS,2026-10-21T11:00:01.438Z,https://upbit.com/service_center/notice?id=1673103094,https://ticklisting.com/listings/upbit-listing-spot-axis-2026-10-21/
-binance-trading-end-perp-mito-2026-10-21,binance,trading-end,perp,MITO,2026-10-21T09:32:47.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-mito-2026-10-21/
-binance-trading-end-perp-ptb-2026-10-21,binance,trading-end,perp,PTB,2026-10-21T09:32:45.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-ptb-2026-10-21/
 binance-delisting-perp-mito-ptb-2026-10-21,binance,delisting,perp,PTB MITO,2026-10-21T09:30:03.006Z,https://www.binance.com/en/support/announcement/detail/c30e6891afa54651ba950f8af144f861,https://ticklisting.com/listings/binance-delisting-perp-mito-ptb-2026-10-21/
 hyperliquid-listing-spot-lzcc-2026-10-21,hyperliquid,listing,spot,LZCC,2026-10-21T02:27:31.000Z,https://app.hyperliquid.xyz/trade/LZCC/USDC,https://ticklisting.com/listings/hyperliquid-listing-spot-lzcc-2026-10-21/
 bithumb-listing-spot-pybobo-2026-10-21,bithumb,listing,spot,PYBOBO,2026-10-21T01:54:38.223Z,https://feed.bithumb.com/notice/1655301,https://ticklisting.com/listings/bithumb-listing-spot-pybobo-2026-10-21/
@@ -237,8 +206,9 @@ binance-alpha-trading-end-alpha-pythia-2026-10-09,binance-alpha,trading-end,alph
 binance-alpha-delisting-alpha-blum-cai-cdl-cudis-10more-ffa67274-2026-10-09,binance-alpha,delisting,alpha,SUP CUDIS PYTHIA BLUM KIN DN GAIA STRIKE CDL KO VRA EPT SLX CAI,2026-10-09T08:00:06.000Z,https://www.binance.com/en/support/announcement/detail/56476c15963b4c0cb113ab0e22613c5c,https://ticklisting.com/listings/binance-alpha-delisting-alpha-blum-cai-cdl-cudis-10more-ffa67274-2026-10-09/
 binance-delisting-watch-spot-bico-cvc-2026-10-09,binance,delisting-watch,spot,BICO CVC,2026-10-09T07:00:16.326Z,https://www.binance.com/en/support/announcement/detail/0dfee98051814fccb9f18ce49b8425bb,https://ticklisting.com/listings/binance-delisting-watch-spot-bico-cvc-2026-10-09/
 coinbase-delisting-spot-bal-tnsr-2026-10-08,coinbase,delisting,spot,BAL TNSR,2026-10-08T20:34:26.118Z,https://x.com/CoinbaseMarkets/status/2108294971623100924,https://ticklisting.com/listings/coinbase-delisting-spot-bal-tnsr-2026-10-08/
+coinbase-listing-spot-data-2026-10-08,coinbase,listing,spot,DATA,2026-10-08T15:54:57.182Z,https://status.exchange.coinbase.com/incidents/p18d57k2wh96,https://ticklisting.com/listings/coinbase-listing-spot-data-2026-10-08/
 robinhood-trading-start-spot-xdc-2026-10-08,robinhood,trading-start,spot,XDC,2026-10-08T13:29:10.418Z,https://robinhood.com/us/en/crypto/xdc,https://ticklisting.com/listings/robinhood-trading-start-spot-xdc-2026-10-08/
-robinhood-listing-spot-xdc-2026-10-08,robinhood,listing,spot,XDC,2026-10-08T13:17:26.211Z,https://robinhood.com/us/en/crypto/xdc,https://ticklisting.com/listings/robinhood-listing-spot-xdc-2026-10-08/
+robinhood-roadmap-spot-xdc-2026-10-08,robinhood,roadmap,spot,XDC,2026-10-08T13:17:26.211Z,https://robinhood.com/us/en/crypto/xdc,https://ticklisting.com/listings/robinhood-roadmap-spot-xdc-2026-10-08/
 bithumb-listing-spot-pons-2026-10-08,bithumb,listing,spot,PONS,2026-10-08T02:56:50.322Z,https://feed.bithumb.com/notice/1655215,https://ticklisting.com/listings/bithumb-listing-spot-pons-2026-10-08/
 upbit-listing-spot-pons-2026-10-08,upbit,listing,spot,PONS,2026-10-08T02:37:41.757Z,https://upbit.com/service_center/notice?id=465223474,https://ticklisting.com/listings/upbit-listing-spot-pons-2026-10-08/
 bithumb-listing-spot-aia-cashcat-2026-10-08,bithumb,listing,spot,AIA CASHCAT,2026-10-08T02:16:04.778Z,https://feed.bithumb.com/notice/1655214,https://ticklisting.com/listings/bithumb-listing-spot-aia-cashcat-2026-10-08/
@@ -251,7 +221,7 @@ coinbase-roadmap-spot-pons-whuf-2026-10-06,coinbase,roadmap,spot,PONS WHUF,2026-
 upbit-listing-spot-nmr-2026-10-06,upbit,listing,spot,NMR,2026-10-06T11:36:27.027Z,https://upbit.com/service_center/notice?id=330345227,https://ticklisting.com/listings/upbit-listing-spot-nmr-2026-10-06/
 bithumb-listing-spot-br-pod-2026-10-06,bithumb,listing,spot,BR POD,2026-10-06T07:52:10.553Z,https://feed.bithumb.com/notice/1655191,https://ticklisting.com/listings/bithumb-listing-spot-br-pod-2026-10-06/
 robinhood-trading-start-spot-mon-2026-10-05,robinhood,trading-start,spot,MON,2026-10-05T21:26:40.698Z,https://robinhood.com/us/en/crypto/MON,https://ticklisting.com/listings/robinhood-trading-start-spot-mon-2026-10-05/
-robinhood-listing-spot-mon-2026-10-05,robinhood,listing,spot,MON,2026-10-05T21:21:19.206Z,https://robinhood.com/us/en/crypto/MON,https://ticklisting.com/listings/robinhood-listing-spot-mon-2026-10-05/
+robinhood-roadmap-spot-mon-2026-10-05,robinhood,roadmap,spot,MON,2026-10-05T21:21:19.206Z,https://robinhood.com/us/en/crypto/MON,https://ticklisting.com/listings/robinhood-roadmap-spot-mon-2026-10-05/
 binance-trading-end-perp-pumpbtc-2026-10-05,binance,trading-end,perp,PUMPBTC,2026-10-05T05:00:05.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-pumpbtc-2026-10-05/
 binance-trading-end-perp-prompt-2026-10-05,binance,trading-end,perp,PROMPT,2026-10-05T05:00:05.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-prompt-2026-10-05/
 binance-trading-end-perp-1000000bob-2026-10-05,binance,trading-end,perp,1000000BOB,2026-10-05T05:00:05.000Z,,https://ticklisting.com/listings/binance-trading-end-perp-1000000bob-2026-10-05/
@@ -291,10 +261,10 @@ coinbase-listing-spot-bluechip-2026-09-16,coinbase,listing,spot,BLUECHIP,2026-09
 coinbase-roadmap-spot-bluechip-ritual-2026-09-16,coinbase,roadmap,spot,BLUECHIP RITUAL,2026-09-16T13:09:33.542Z,https://x.com/CoinbaseMarkets/status/2100210481801707685,https://ticklisting.com/listings/coinbase-roadmap-spot-bluechip-ritual-2026-09-16/
 binance-alpha-trading-start-alpha-dgai-2026-09-16,binance-alpha,trading-start,alpha,DGAI,2026-09-16T08:00:06.078Z,https://www.binance.com/en/alpha/bsc/0x10d4183389e99233db3cc981c43443ebd28ebd5e,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-dgai-2026-09-16/
 binance-alpha-listing-alpha-apm-2026-09-15,binance-alpha,listing,alpha,APM,2026-09-15T09:15:01.769Z,https://x.com/BinanceWallet/status/2099789072642474413,https://ticklisting.com/listings/binance-alpha-listing-alpha-apm-2026-09-15/
-robinhood-listing-spot-index-2026-09-14,robinhood,listing,spot,INDEX,2026-09-14T19:26:41.404Z,,https://ticklisting.com/listings/robinhood-listing-spot-index-2026-09-14/
+robinhood-roadmap-spot-index-2026-09-14,robinhood,roadmap,spot,INDEX,2026-09-14T19:26:41.404Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-index-2026-09-14/
 bithumb-delisting-spot-rss3-2026-09-14,bithumb,delisting,spot,RSS3,2026-09-14T07:30:00.403Z,https://feed.bithumb.com/notice/1654836,https://ticklisting.com/listings/bithumb-delisting-spot-rss3-2026-09-14/
 hyperliquid-listing-spot-syn-2026-09-13,hyperliquid,listing,spot,SYN,2026-09-13T20:33:38.000Z,https://app.hyperliquid.xyz/trade/SYN/USDC,https://ticklisting.com/listings/hyperliquid-listing-spot-syn-2026-09-13/
-robinhood-listing-spot-frong-juggernaut-2026-09-10,robinhood,listing,spot,JUGGERNAUT FRONG,2026-09-10T12:29:34.693Z,,https://ticklisting.com/listings/robinhood-listing-spot-frong-juggernaut-2026-09-10/
+robinhood-roadmap-spot-frong-juggernaut-2026-09-10,robinhood,roadmap,spot,JUGGERNAUT FRONG,2026-09-10T12:29:34.693Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-frong-juggernaut-2026-09-10/
 upbit-delisting-spot-rvn-2026-09-10,upbit,delisting,spot,RVN,2026-09-10T09:30:01.949Z,https://upbit.com/service_center/notice?id=960611251,https://ticklisting.com/listings/upbit-delisting-spot-rvn-2026-09-10/
 bithumb-delisting-spot-rvn-2026-09-10,bithumb,delisting,spot,RVN,2026-09-10T09:30:00.513Z,https://feed.bithumb.com/notice/1654821,https://ticklisting.com/listings/bithumb-delisting-spot-rvn-2026-09-10/
 binance-delisting-spot-usdp-2026-09-10,binance,delisting,spot,USDP,2026-09-10T06:00:14.868Z,https://www.binance.com/en/support/announcement/detail/8e6fd91b79a34bddbd7643ef002db47e,https://ticklisting.com/listings/binance-delisting-spot-usdp-2026-09-10/
@@ -330,7 +300,7 @@ binance-alpha-trading-start-alpha-cp-2026-09-04,binance-alpha,trading-start,alph
 bithumb-delisting-spot-sundog-2026-09-04,bithumb,delisting,spot,SUNDOG,2026-09-04T07:00:00.248Z,https://feed.bithumb.com/notice/1654773,https://ticklisting.com/listings/bithumb-delisting-spot-sundog-2026-09-04/
 binance-alpha-listing-alpha-flork-pons-2026-09-03,binance-alpha,listing,alpha,PONS FLORK,2026-09-03T01:14:45.314Z,https://x.com/BinanceWallet/status/2095319553282822436,https://ticklisting.com/listings/binance-alpha-listing-alpha-flork-pons-2026-09-03/
 binance-alpha-trading-start-alpha-flork-2026-09-02,binance-alpha,trading-start,alpha,FLORK,2026-09-02T13:32:53.000Z,,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-flork-2026-09-02/
-robinhood-listing-spot-pons-2026-09-02,robinhood,listing,spot,PONS,2026-09-02T13:29:41.000Z,,https://ticklisting.com/listings/robinhood-listing-spot-pons-2026-09-02/
+robinhood-roadmap-spot-pons-2026-09-02,robinhood,roadmap,spot,PONS,2026-09-02T13:29:41.000Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-pons-2026-09-02/
 coinbase-listing-spot-cp-2026-09-01,coinbase,listing,spot,CP,2026-09-01T20:34:58.365Z,https://x.com/CoinbaseMarkets/status/2094886755849711818,https://ticklisting.com/listings/coinbase-listing-spot-cp-2026-09-01/
 binance-listing-perp-marscoin-2026-09-01,binance,listing,perp,MARSCOIN,2026-09-01T08:45:06.531Z,https://www.binance.com/en/support/announcement/detail/4d9ae75c02114187b699cfe1380ac81e,https://ticklisting.com/listings/binance-listing-perp-marscoin-2026-09-01/
 upbit-delisting-watch-spot-inj-2026-09-01,upbit,delisting-watch,spot,INJ,2026-09-01T08:02:57.000Z,https://upbit.com/service_center/notice?id=1798975430,https://ticklisting.com/listings/upbit-delisting-watch-spot-inj-2026-09-01/
@@ -390,7 +360,7 @@ upbit-listing-spot-bsb-2026-08-07,upbit,listing,spot,BSB,2026-08-07T02:55:17.871
 bithumb-listing-spot-bsb-2026-08-07,bithumb,listing,spot,BSB,2026-08-07T02:38:56.892Z,https://feed.bithumb.com/notice/1654365,https://ticklisting.com/listings/bithumb-listing-spot-bsb-2026-08-07/
 upbit-listing-spot-kmno-2026-08-07,upbit,listing,spot,KMNO,2026-08-07T02:09:45.691Z,https://upbit.com/service_center/notice?id=1908054133,https://ticklisting.com/listings/upbit-listing-spot-kmno-2026-08-07/
 robinhood-trading-start-spot-cashcat-2026-08-06,robinhood,trading-start,spot,CASHCAT,2026-08-06T12:46:48.000Z,https://robinhood.com/us/en/crypto/CASHCAT,https://ticklisting.com/listings/robinhood-trading-start-spot-cashcat-2026-08-06/
-robinhood-listing-spot-cashcat-2026-08-06,robinhood,listing,spot,CASHCAT,2026-08-06T12:41:58.000Z,https://robinhood.com/us/en/crypto/CASHCAT,https://ticklisting.com/listings/robinhood-listing-spot-cashcat-2026-08-06/
+robinhood-roadmap-spot-cashcat-2026-08-06,robinhood,roadmap,spot,CASHCAT,2026-08-06T12:41:58.000Z,https://robinhood.com/us/en/crypto/CASHCAT,https://ticklisting.com/listings/robinhood-roadmap-spot-cashcat-2026-08-06/
 upbit-listing-spot-cap-2026-08-06,upbit,listing,spot,CAP,2026-08-06T01:55:15.951Z,https://upbit.com/service_center/notice?id=1518829904,https://ticklisting.com/listings/upbit-listing-spot-cap-2026-08-06/
 bithumb-listing-spot-ub-2026-08-06,bithumb,listing,spot,UB,2026-08-06T01:19:05.234Z,https://feed.bithumb.com/notice/1654358,https://ticklisting.com/listings/bithumb-listing-spot-ub-2026-08-06/
 upbit-listing-spot-grvt-2026-08-05,upbit,listing,spot,GRVT,2026-08-05T04:42:32.202Z,https://upbit.com/service_center/notice?id=551269062,https://ticklisting.com/listings/upbit-listing-spot-grvt-2026-08-05/
@@ -432,7 +402,7 @@ upbit-watch-lifted-spot-taiko-2026-07-24,upbit,watch-lifted,spot,TAIKO,2026-07-2
 bithumb-watch-lifted-spot-taiko-2026-07-24,bithumb,watch-lifted,spot,TAIKO,2026-07-24T07:00:01.005Z,,https://ticklisting.com/listings/bithumb-watch-lifted-spot-taiko-2026-07-24/
 binance-delisting-watch-spot-acx-lsk-stx-2026-07-24,binance,delisting-watch,spot,ACX LSK STX,2026-07-24T03:00:09.479Z,https://www.binance.com/en/support/announcement/detail/12056a79b7f545a3aa03fa5031f77b16,https://ticklisting.com/listings/binance-delisting-watch-spot-acx-lsk-stx-2026-07-24/
 robinhood-trading-start-spot-bill-2026-07-23,robinhood,trading-start,spot,BILL,2026-07-23T14:02:55.000Z,https://robinhood.com/us/en/crypto/BILL,https://ticklisting.com/listings/robinhood-trading-start-spot-bill-2026-07-23/
-robinhood-listing-spot-bill-2026-07-23,robinhood,listing,spot,BILL,2026-07-23T13:57:34.000Z,https://robinhood.com/us/en/crypto/BILL,https://ticklisting.com/listings/robinhood-listing-spot-bill-2026-07-23/
+robinhood-roadmap-spot-bill-2026-07-23,robinhood,roadmap,spot,BILL,2026-07-23T13:57:34.000Z,https://robinhood.com/us/en/crypto/BILL,https://ticklisting.com/listings/robinhood-roadmap-spot-bill-2026-07-23/
 bithumb-listing-spot-check-2026-07-23,bithumb,listing,spot,CHECK,2026-07-23T03:15:54.184Z,https://feed.bithumb.com/notice/1654180,https://ticklisting.com/listings/bithumb-listing-spot-check-2026-07-23/
 upbit-listing-spot-o-2026-07-23,upbit,listing,spot,O,2026-07-23T02:15:03.430Z,https://upbit.com/service_center/notice?id=1912301128,https://ticklisting.com/listings/upbit-listing-spot-o-2026-07-23/
 upbit-delisting-watch-spot-zil-2026-07-22,upbit,delisting-watch,spot,ZIL,2026-07-22T10:00:00.000Z,https://upbit.com/service_center/notice?id=469118962,https://ticklisting.com/listings/upbit-delisting-watch-spot-zil-2026-07-22/
@@ -468,7 +438,7 @@ binance-alpha-trading-start-alpha-dataip-2026-07-02,binance-alpha,trading-start,
 binance-listing-spot-gram-2026-07-02,binance,listing,spot,GRAM,2026-07-02T07:46:17.000Z,,https://ticklisting.com/listings/binance-listing-spot-gram-2026-07-02/
 binance-listing-perp-gram-2026-07-02,binance,listing,perp,GRAM,2026-07-02T07:45:17.244Z,https://www.binance.com/en/support/announcement/detail/3da0bd5b07bf497db5788fed38d478b0,https://ticklisting.com/listings/binance-listing-perp-gram-2026-07-02/
 coinbase-delisting-perp-ip-2026-07-01,coinbase,delisting,perp,IP,2026-07-01T14:38:44.532Z,https://x.com/CoinbaseMarkets/status/2072329059829199234,https://ticklisting.com/listings/coinbase-delisting-perp-ip-2026-07-01/
-binance-listing-perp-btcu-ethu-2026-06-30,binance,listing,perp,BTCU ETHU,2026-06-30T14:45:03.699Z,https://www.binance.com/en/support/announcement/detail/25da4614ffff435fa28544b27fd33a39,https://ticklisting.com/listings/binance-listing-perp-btcu-ethu-2026-06-30/
+binance-pair-added-perp-btc-eth-2026-06-30,binance,pair-added,perp,BTC ETH,2026-06-30T14:45:03.699Z,https://www.binance.com/en/support/announcement/detail/25da4614ffff435fa28544b27fd33a39,https://ticklisting.com/listings/binance-pair-added-perp-btc-eth-2026-06-30/
 binance-alpha-delisting-alpha-cypr-dgram-lunai-oik-4more-46a20f74-2026-06-30,binance-alpha,delisting,alpha,TTD OIK LUNAI TOWN VINU PUP CYPR DGRAM,2026-06-30T10:30:11.000Z,https://www.binance.com/en/support/announcement/detail/dc8c4b58f26549b1b629cbd254115dc0,https://ticklisting.com/listings/binance-alpha-delisting-alpha-cypr-dgram-lunai-oik-4more-46a20f74-2026-06-30/
 binance-launch-program-other-opg-2026-06-30,binance,launch-program,other,OPG,2026-06-30T05:00:04.999Z,https://www.binance.com/en/support/announcement/detail/b026c9829d28459cb1f1a95000960a08,https://ticklisting.com/listings/binance-launch-program-other-opg-2026-06-30/
 upbit-listing-spot-ai-2026-06-30,upbit,listing,spot,AI,2026-06-30T03:00:55.885Z,https://upbit.com/service_center/notice?id=6335,https://ticklisting.com/listings/upbit-listing-spot-ai-2026-06-30/
@@ -590,7 +560,7 @@ upbit-listing-spot-up2-2026-05-13,upbit,listing,spot,UP2,2026-05-13T09:27:21.239
 binance-delisting-spot-ata-farm-mln-phb-1more-fa58300b-2026-05-13,binance,delisting,spot,ATA FARM MLN PHB SYS,2026-05-13T08:00:06.823Z,https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76,https://ticklisting.com/listings/binance-delisting-spot-ata-farm-mln-phb-1more-fa58300b-2026-05-13/
 upbit-delisting-watch-spot-oxt-2026-05-12,upbit,delisting-watch,spot,OXT,2026-05-12T06:00:00.000Z,https://upbit.com/service_center/notice?id=6216,https://ticklisting.com/listings/upbit-delisting-watch-spot-oxt-2026-05-12/
 upbit-listing-spot-vvv-2026-05-12,upbit,listing,spot,VVV,2026-05-12T05:00:00.701Z,https://upbit.com/service_center/notice?id=6215,https://ticklisting.com/listings/upbit-listing-spot-vvv-2026-05-12/
-robinhood-listing-spot-blend-2026-05-08,robinhood,listing,spot,BLEND,2026-05-08T13:20:13.000Z,,https://ticklisting.com/listings/robinhood-listing-spot-blend-2026-05-08/
+robinhood-roadmap-spot-blend-2026-05-08,robinhood,roadmap,spot,BLEND,2026-05-08T13:20:13.000Z,,https://ticklisting.com/listings/robinhood-roadmap-spot-blend-2026-05-08/
 binance-alpha-trading-start-alpha-share-2026-05-08,binance-alpha,trading-start,alpha,SHARE,2026-05-08T10:00:07.000Z,,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-share-2026-05-08/
 bithumb-listing-spot-pros-2026-05-08,bithumb,listing,spot,PROS,2026-05-08T09:53:56.674Z,https://feed.bithumb.com/notice/1653160,https://ticklisting.com/listings/bithumb-listing-spot-pros-2026-05-08/
 upbit-listing-spot-pros-2026-05-08,upbit,listing,spot,PROS,2026-05-08T09:30:00.847Z,https://upbit.com/service_center/notice?id=6207,https://ticklisting.com/listings/upbit-listing-spot-pros-2026-05-08/
@@ -642,6 +612,7 @@ robinhood-listing-spot-zec-2026-04-23,robinhood,listing,spot,ZEC,2026-04-23T13:0
 upbit-listing-spot-spk-2026-04-23,upbit,listing,spot,SPK,2026-04-23T02:20:00.550Z,https://upbit.com/service_center/notice?id=6162,https://ticklisting.com/listings/upbit-listing-spot-spk-2026-04-23/
 coinbase-listing-spot-blend-2026-04-22,coinbase,listing,spot,BLEND,2026-04-22T16:31:27.997Z,https://x.com/CoinbaseMarkets/status/2046990277265539392,https://ticklisting.com/listings/coinbase-listing-spot-blend-2026-04-22/
 binance-listing-perp-opg-2026-04-22,binance,listing,perp,OPG,2026-04-22T14:51:56.945Z,https://www.binance.com/en/support/announcement/detail/e4b4751f7ee845dd9df5c1bfd94ade51,https://ticklisting.com/listings/binance-listing-perp-opg-2026-04-22/
+coinbase-listing-spot-tgbp-2026-04-22,coinbase,listing,spot,TGBP,2026-04-22T12:49:24.687Z,https://status.exchange.coinbase.com/incidents/y7vlf5x9q108,https://ticklisting.com/listings/coinbase-listing-spot-tgbp-2026-04-22/
 robinhood-listing-spot-usdg-2026-04-22,robinhood,listing,spot,USDG,2026-04-22T12:31:30.000Z,,https://ticklisting.com/listings/robinhood-listing-spot-usdg-2026-04-22/
 hyperliquid-listing-perp-chip-2026-04-22,hyperliquid,listing,perp,CHIP,2026-04-22T02:30:42.000Z,https://app.hyperliquid.xyz/trade/CHIP,https://ticklisting.com/listings/hyperliquid-listing-perp-chip-2026-04-22/
 coinbase-listing-spot-diem-2026-04-21,coinbase,listing,spot,DIEM,2026-04-21T20:19:25.976Z,https://x.com/CoinbaseMarkets/status/2046685259001979112,https://ticklisting.com/listings/coinbase-listing-spot-diem-2026-04-21/
@@ -733,6 +704,7 @@ coinbase-roadmap-spot-edgex-2026-03-17,coinbase,roadmap,spot,EDGEX,2026-03-17T21
 coinbase-roadmap-spot-kat-2026-03-17,coinbase,roadmap,spot,KAT,2026-03-17T16:26:05.079Z,https://x.com/CoinbaseMarkets/status/2033942959687663696,https://ticklisting.com/listings/coinbase-roadmap-spot-kat-2026-03-17/
 coinbase-roadmap-spot-prl-2026-03-17,coinbase,roadmap,spot,PRL,2026-03-17T00:21:06.579Z,https://x.com/CoinbaseMarkets/status/2033700115777511537,https://ticklisting.com/listings/coinbase-roadmap-spot-prl-2026-03-17/
 binance-listing-perp-cfg-2026-03-16,binance,listing,perp,CFG,2026-03-16T12:30:09.346Z,https://www.binance.com/en/support/announcement/detail/de6b9988ebb24d718e35ee5d6864de05,https://ticklisting.com/listings/binance-listing-perp-cfg-2026-03-16/
+binance-alpha-trading-start-alpha-cfg-2026-03-16,binance-alpha,trading-start,alpha,CFG,2026-03-16T10:48:13.000Z,https://www.binance.com/en/alpha/ethereum/0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-cfg-2026-03-16/
 binance-listing-spot-cfg-2026-03-16,binance,listing,spot,CFG,2026-03-16T10:22:39.260Z,https://www.binance.com/en/support/announcement/detail/bcd4473a511948bf8b305f0f6a695313,https://ticklisting.com/listings/binance-listing-spot-cfg-2026-03-16/
 binance-delisting-perp-1000why-bdxn-vfy-2026-03-13,binance,delisting,perp,VFY 1000WHY BDXN,2026-03-13T14:14:19.653Z,https://www.binance.com/en/support/announcement/detail/f6ebc17e4dbd451b873d9ef25c801237,https://ticklisting.com/listings/binance-delisting-perp-1000why-bdxn-vfy-2026-03-13/
 binance-alpha-trading-start-alpha-up-2026-03-13,binance-alpha,trading-start,alpha,UP,2026-03-13T10:00:08.000Z,,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-up-2026-03-13/
@@ -749,6 +721,7 @@ binance-alpha-trading-start-alpha-sn3-2026-03-11,binance-alpha,trading-start,alp
 upbit-listing-spot-icp-2026-03-11,upbit,listing,spot,ICP,2026-03-11T06:00:00.000Z,https://upbit.com/service_center/notice?id=6069,https://ticklisting.com/listings/upbit-listing-spot-icp-2026-03-11/
 binance-alpha-trading-start-alpha-2026-03-10-3f3d4bda,binance-alpha,trading-start,alpha,龙虾,2026-03-10T10:14:00.000Z,,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-2026-03-10-3f3d4bda/
 binance-alpha-listing-alpha-2026-03-10-459ec3c5,binance-alpha,listing,alpha,龙虾,2026-03-10T10:14:00.000Z,,https://ticklisting.com/listings/binance-alpha-listing-alpha-2026-03-10-459ec3c5/
+binance-alpha-trading-start-alpha-freedom-of-money-2026-03-10-2a8eac22,binance-alpha,trading-start,alpha,Freedom of Money,2026-03-10T10:13:49.000Z,https://www.binance.com/en/alpha/bsc/0x3e17ee3b1895dd1a7cf993a89769c5e029584444,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-freedom-of-money-2026-03-10-2a8eac22/
 bithumb-delisting-spot-nom-2026-03-10,bithumb,delisting,spot,NOM,2026-03-10T07:00:05.000Z,https://feed.bithumb.com/notice/1652227,https://ticklisting.com/listings/bithumb-delisting-spot-nom-2026-03-10/
 binance-alpha-listing-alpha-sn3-2026-03-09,binance-alpha,listing,alpha,SN3,2026-03-09T11:31:00.518Z,https://x.com/BinanceWallet/status/2030969598452121892,https://ticklisting.com/listings/binance-alpha-listing-alpha-sn3-2026-03-09/
 coinbase-roadmap-spot-blend-2026-03-07,coinbase,roadmap,spot,BLEND,2026-03-07T18:24:24.365Z,https://x.com/CoinbaseMarkets/status/2030348857595351418,https://ticklisting.com/listings/coinbase-roadmap-spot-blend-2026-03-07/
@@ -777,6 +750,7 @@ binance-listing-pre-market-kat-2026-03-02,binance,listing,pre-market,KAT,2026-03
 binance-listing-perp-robo-2026-02-27,binance,listing,perp,ROBO,2026-02-27T08:00:22.463Z,https://www.binance.com/en/support/announcement/detail/35787d4177b84f1bbe32aeeb94232e86,https://ticklisting.com/listings/binance-listing-perp-robo-2026-02-27/
 binance-alpha-trading-start-alpha-robo-2026-02-27,binance-alpha,trading-start,alpha,ROBO,2026-02-27T08:00:07.000Z,,https://ticklisting.com/listings/binance-alpha-trading-start-alpha-robo-2026-02-27/
 upbit-delisting-spot-nom-2026-02-27,upbit,delisting,spot,NOM,2026-02-27T06:00:00.000Z,https://upbit.com/service_center/notice?id=6047,https://ticklisting.com/listings/upbit-delisting-spot-nom-2026-02-27/
+coinbase-listing-spot-robo-2026-02-26,coinbase,listing,spot,ROBO,2026-02-26T21:04:42.328Z,https://status.exchange.coinbase.com/incidents/cgz6r6bzzw7h,https://ticklisting.com/listings/coinbase-listing-spot-robo-2026-02-26/
 robinhood-listing-spot-cc-2026-02-26,robinhood,listing,spot,CC,2026-02-26T13:27:27.000Z,https://robinhood.com/us/en/crypto/CC,https://ticklisting.com/listings/robinhood-listing-spot-cc-2026-02-26/
 bithumb-delisting-spot-bly-2026-02-26,bithumb,delisting,spot,BLY,2026-02-26T07:00:04.000Z,https://feed.bithumb.com/notice/1652117,https://ticklisting.com/listings/bithumb-delisting-spot-bly-2026-02-26/
 upbit-delisting-spot-dent-2026-02-26,upbit,delisting,spot,DENT,2026-02-26T06:00:00.000Z,https://upbit.com/service_center/notice?id=6045,https://ticklisting.com/listings/upbit-delisting-spot-dent-2026-02-26/
@@ -889,7 +863,7 @@ upbit-listing-spot-sent-2026-01-29,upbit,listing,spot,SENT,2026-01-29T06:15:07.0
 bithumb-listing-spot-elsa-sent-2026-01-29,bithumb,listing,spot,SENT ELSA,2026-01-29T05:52:42.000Z,https://feed.bithumb.com/notice/1651725,https://ticklisting.com/listings/bithumb-listing-spot-elsa-sent-2026-01-29/
 binance-trading-start-perp-gwei-2026-01-29,binance,trading-start,perp,GWEI,2026-01-29T05:30:08.000Z,,https://ticklisting.com/listings/binance-trading-start-perp-gwei-2026-01-29/
 binance-trading-start-perp-birb-2026-01-29,binance,trading-start,perp,BIRB,2026-01-29T05:15:05.000Z,,https://ticklisting.com/listings/binance-trading-start-perp-birb-2026-01-29/
-binance-listing-perp-bird-gwei-2026-01-29,binance,listing,perp,BIRD GWEI,2026-01-29T03:29:48.656Z,https://www.binance.com/en/support/announcement/detail/f36f2df72ca44c53bed7b9c08f303788,https://ticklisting.com/listings/binance-listing-perp-bird-gwei-2026-01-29/
+binance-listing-perp-birb-gwei-2026-01-29,binance,listing,perp,BIRB GWEI,2026-01-29T03:29:48.656Z,https://www.binance.com/en/support/announcement/detail/f36f2df72ca44c53bed7b9c08f303788,https://ticklisting.com/listings/binance-listing-perp-birb-gwei-2026-01-29/
 coinbase-roadmap-spot-hype-2026-01-28,coinbase,roadmap,spot,HYPE,2026-01-28T22:36:18.237Z,https://x.com/CoinbaseMarkets/status/2016641510876328325,https://ticklisting.com/listings/coinbase-roadmap-spot-hype-2026-01-28/
 coinbase-roadmap-spot-inx-2026-01-28,coinbase,roadmap,spot,INX,2026-01-28T16:58:18.894Z,https://x.com/CoinbaseMarkets/status/2016556453146870145,https://ticklisting.com/listings/coinbase-roadmap-spot-inx-2026-01-28/
 coinbase-listing-spot-birb-2026-01-28,coinbase,listing,spot,BIRB,2026-01-28T14:05:40.295Z,https://x.com/CoinbaseMarkets/status/2016513006033662083,https://ticklisting.com/listings/coinbase-listing-spot-birb-2026-01-28/
@@ -929,7 +903,7 @@ binance-trading-start-perp-elsa-2026-01-22,binance,trading-start,perp,ELSA,2026-
 binance-listing-perp-elsa-2026-01-22,binance,listing,perp,ELSA,2026-01-22T06:47:09.007Z,https://www.binance.com/en/support/announcement/detail/4afa6aa807234762b141920847b4fe0b,https://ticklisting.com/listings/binance-listing-perp-elsa-2026-01-22/
 upbit-listing-spot-elsa-2026-01-22,upbit,listing,spot,ELSA,2026-01-22T05:30:00.000Z,https://upbit.com/service_center/notice?id=5953,https://ticklisting.com/listings/upbit-listing-spot-elsa-2026-01-22/
 binance-listing-spot-sent-2026-01-22,binance,listing,spot,SENT,2026-01-22T05:25:54.238Z,https://www.binance.com/en/support/announcement/detail/85af9e52f60547dd8f7b67fd3dc2f7b4,https://ticklisting.com/listings/binance-listing-spot-sent-2026-01-22/
-bithumb-listing-spot-skr-srk-2026-01-22,bithumb,listing,spot,SRK SKR,2026-01-22T03:16:17.000Z,https://feed.bithumb.com/notice/1651624,https://ticklisting.com/listings/bithumb-listing-spot-skr-srk-2026-01-22/
+bithumb-listing-spot-skr-2026-01-22,bithumb,listing,spot,SKR,2026-01-22T03:16:17.000Z,https://feed.bithumb.com/notice/1651624,https://ticklisting.com/listings/bithumb-listing-spot-skr-2026-01-22/
 hyperliquid-listing-perp-skr-2026-01-22,hyperliquid,listing,perp,SKR,2026-01-22T02:52:50.040Z,https://app.hyperliquid.xyz/trade/SKR,https://ticklisting.com/listings/hyperliquid-listing-perp-skr-2026-01-22/
 binance-trading-start-perp-2026-01-21-c03aa8bc,binance,trading-start,perp,我踏马来了,2026-01-21T14:30:49.000Z,,https://ticklisting.com/listings/binance-trading-start-perp-2026-01-21-c03aa8bc/
 coinbase-listing-spot-skr-2026-01-21,coinbase,listing,spot,SKR,2026-01-21T14:29:52.321Z,https://x.com/CoinbaseMarkets/status/2013982381212860508,https://ticklisting.com/listings/coinbase-listing-spot-skr-2026-01-21/
