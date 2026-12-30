@@ -5,7 +5,7 @@ price did in the first minute, five minutes, hour and day. Renewed every day. Ke
 and trades them on your own exchange account, from a trading server that it rents, sets up and runs for you.
 
 <!-- state -->
-**4,639 posts**, the newest of 2026-12-29 04:52 UTC. Updated 29 December 2026.
+**4,660 posts**, the newest of 2026-12-29 08:57 UTC. Updated 30 December 2026.
 <!-- /state -->
 
 ## How much does a coin rise after a listing?
@@ -15,8 +15,8 @@ Median over the last twelve months, against the last trade before the exchange's
 <!-- prices -->
 | Exchange | Coins | Highest in the first minute | After a minute | After an hour | After a day |
 |---|---|---|---|---|---|
-| Upbit, Korean won market | 84 | +29.0% | +19.8% | +27.4% | +6.5% |
-| Bithumb | 91 | +10.4% | +6.8% | +5.1% | +0.5% |
+| Upbit, Korean won market | 84 | +29.0% | +19.8% | +27.4% | +6.9% |
+| Bithumb | 92 | +10.6% | +6.7% | +5.1% | +0.8% |
 | Binance spot | 27 | +10.6% | +4.9% | +3.8% | -0.3% |
 | Binance futures | 26 | +10.9% | +5.9% | +8.5% | +0.4% |
 | Coinbase | 36 | +2.7% | +1.6% | +1.0% | +0.7% |
@@ -35,6 +35,7 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 <!-- listings -->
 | Time (UTC) | Exchange | Coins | Market | Details |
 |---|---|---|---|---|
+| 2026-12-29 05:30 | Bithumb | DIA | spot | [page](https://ticklisting.com/listings/bithumb-listing-spot-dia-2026-12-29/) |
 | 2026-12-29 04:52 | Upbit | ICNT | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-icnt-2026-12-29/) |
 | 2026-12-29 04:52 | Upbit | MAGMA, FRAX | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/) |
 | 2026-12-24 02:20 | Hyperliquid | ZXMR | spot | [page](https://ticklisting.com/listings/hyperliquid-listing-spot-zxmr-2026-12-24/) |
@@ -54,7 +55,6 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 | 2026-12-07 08:28 | Bithumb | FHE | spot | [page](https://ticklisting.com/listings/bithumb-listing-spot-fhe-2026-12-07/) |
 | 2026-12-07 07:30 | Upbit | SAPIEN | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-sapien-2026-12-07/) |
 | 2026-12-07 07:10 | Upbit | STRK | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-strk-2026-12-07/) |
-| 2026-12-04 21:29 | Hyperliquid | BACKKK | spot | [page](https://ticklisting.com/listings/hyperliquid-listing-spot-backkk-2026-12-04/) |
 <!-- /listings -->
 
 ## Latest delistings
@@ -96,11 +96,11 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 <!-- counts -->
 | Exchange | Listings | Delistings | All posts | First post |
 |---|---|---|---|---|
-| Upbit | 310 | 48 | 423 | 2018-01-30 |
-| Bithumb | 312 | 80 | 586 | 2018-04-03 |
+| Upbit | 310 | 48 | 427 | 2018-01-30 |
+| Bithumb | 313 | 80 | 587 | 2018-04-03 |
 | Binance | 876 | 96 | 1,843 | 2017-10-16 |
 | Binance Alpha | 589 | 14 | 979 | 2025-01-03 |
-| Coinbase | 361 | 35 | 590 | 2018-08-07 |
+| Coinbase | 361 | 35 | 606 | 2018-08-07 |
 | Robinhood | 67 | 0 | 88 | 2024-12-19 |
 | Hyperliquid | 130 | 0 | 130 | 2024-12-10 |
 <!-- /counts -->
