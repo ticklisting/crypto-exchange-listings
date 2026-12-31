@@ -5,7 +5,7 @@ price did in the first minute, five minutes, hour and day. Renewed every day. Ke
 and trades them on your own exchange account, from a trading server that it rents, sets up and runs for you.
 
 <!-- state -->
-**4,634 posts**, the newest of 2026-12-29 05:30 UTC. Updated 31 December 2026.
+**4,637 posts**, the newest of 2026-12-31 04:27 UTC. Updated 31 December 2026.
 <!-- /state -->
 
 ## How much does a coin rise after a listing?
@@ -37,6 +37,7 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 <!-- listings -->
 | Time (UTC) | Exchange | Coins | Market | Details |
 |---|---|---|---|---|
+| 2026-12-31 04:27 | Upbit | USDGO, POPCAT, TURBO | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) |
 | 2026-12-29 05:30 | Bithumb | DIA | spot | [page](https://ticklisting.com/listings/bithumb-listing-spot-dia-2026-12-29/) |
 | 2026-12-29 04:52 | Upbit | ICNT | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-icnt-2026-12-29/) |
 | 2026-12-29 04:52 | Upbit | MAGMA, FRAX | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/) |
@@ -56,7 +57,6 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 | 2026-12-08 05:01 | Binance Alpha | STRN | alpha | [page](https://ticklisting.com/listings/binance-alpha-listing-alpha-strn-2026-12-08/) |
 | 2026-12-07 08:28 | Bithumb | FHE | spot | [page](https://ticklisting.com/listings/bithumb-listing-spot-fhe-2026-12-07/) |
 | 2026-12-07 07:30 | Upbit | SAPIEN | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-sapien-2026-12-07/) |
-| 2026-12-07 07:10 | Upbit | STRK | spot | [page](https://ticklisting.com/listings/upbit-listing-spot-strk-2026-12-07/) |
 <!-- /listings -->
 
 ## Latest delistings
@@ -98,8 +98,8 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 <!-- counts -->
 | Exchange | Listings | Delistings | All posts | First post |
 |---|---|---|---|---|
-| Upbit | 310 | 48 | 423 | 2018-01-30 |
-| Bithumb | 313 | 80 | 587 | 2018-04-03 |
+| Upbit | 311 | 48 | 425 | 2018-01-30 |
+| Bithumb | 313 | 80 | 588 | 2018-04-03 |
 | Binance | 875 | 96 | 1,832 | 2017-10-16 |
 | Binance Alpha | 589 | 14 | 981 | 2025-01-03 |
 | Coinbase | 364 | 35 | 593 | 2018-08-07 |
