@@ -16,5 +16,5 @@ jobs:
       - run: |
           git config user.name "TickListing"
           git config user.email "support@ticklisting.com"
-          git add data README.md
+          git add data README*.md
           git diff --cached --quiet || (git commit -m "data: listings and delistings of today" && git push)
