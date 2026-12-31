@@ -30,6 +30,8 @@ Median over the last twelve months, against the last trade before the exchange's
 [how fast a listing bot has to be](https://ticklisting.com/how-fast-does-a-listing-bot-need-to-be/).
 The first tenth of a second, second, ten seconds and minute have tables of their own: [after an Upbit listing](https://github.com/ticklisting/upbit-listing-price-first-seconds), [after a Binance delisting](https://github.com/ticklisting/binance-delisting-price-first-seconds).
 
+**How much of it is left after a second, a minute, an hour, and is it too late to buy?** Worked out step by step, with the code and the charts: [notebook](how-much-is-left-after-a-listing.ipynb). It reads the files of the day by itself.
+
 ## Latest listings
 
 <!-- listings -->
