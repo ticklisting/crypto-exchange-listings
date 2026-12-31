@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Fetches both files from ticklisting.com and writes data/archive.csv, data/moves.csv and the tables of the README. Standard library only.
+"""Fetches both files from ticklisting.com and writes data/archive.csv, data/moves.csv, the three lists made from them (Upbit's listings,
+Binance's delistings, Binance's new listings) and the tables of every README. Standard library only.
 
     python3 update.py            fetch and write
     python3 update.py archive.csv moves.csv   take these files instead (for a try)
@@ -103,6 +104,81 @@ def price_table(rows: list[dict]) -> str:
     return "\n".join(out)
 
 
+# the lists people ask for by name, a file each: file, exchange, kind, place in the README
+LISTS = [("upbit-listings.csv", "upbit", "listing", "upbit"), ("binance-delistings.csv", "binance", "delisting", "binance"),
+         ("binance-listings.csv", "binance", "listing", "new")]
+PRICES = ["extreme_1m_pct", "change_1h_pct", "change_24h_pct"]
+
+
+def coins_of(archive: list[dict], moves: list[dict], venue: str, kind: str) -> list[dict]:
+    """One row per coin, the newest first; prices where there was one before the notice, empty where not. "1000BOB" beside "BOB" is one coin."""
+    priced = {(m["post_id"], m["coin"]): m for m in moves}
+    out = []
+    for r in sorted((r for r in archive if r["venue"] == venue and r["kind"] == kind), key=lambda r: r["announced_at"], reverse=True):
+        names = r["tickers"].split()
+        for coin in names:
+            if re.fullmatch(r"10+[A-Z].*", coin) and re.sub(r"^10+", "", coin) in names:
+                continue
+            m = priced.get((r["id"], coin), {})
+            seen = m.get("counted_from") == "last_price_before"
+            out.append({"announced_at": r["announced_at"], "coin": coin, "market": r["market"], "won_market": m.get("won_market", ""),
+                        **{c: m.get(c, "") if seen else "" for c in PRICES}, "official_url": r["official_url"], "page_url": r["page_url"]})
+    return out
+
+
+def list_csv(rows: list[dict]) -> str:
+    """Upbit's won market is a column of Upbit's list only."""
+    columns = [c for c in rows[0] if c != "won_market" or any(r[c] for r in rows)]
+    out = io.StringIO(newline="")
+    w = csv.DictWriter(out, columns, extrasaction="ignore", lineterminator="\n")
+    w.writeheader()
+    w.writerows(rows)
+    return out.getvalue()
+
+
+# the words of the tables in every README's language; "" is README.md. `pct`: how the language writes +29.5%
+WORDS = {
+    "": dict(state="**{n} posts**, the newest of {newest} UTC. Updated {today}.", date="Date (UTC)", coin="Coin", market="Market", won="Won market", yes="yes", no="no",
+             up=("Highest in the first minute", "After an hour", "After a day"), down=("Lowest in the first minute", "After an hour", "After a day")),
+    "ru": dict(state="**Записей: {n}**, последняя от {newest} UTC. Обновлено {today}.", date="Дата (UTC)", coin="Монета", market="Рынок", won="Рынок к воне", yes="да", no="нет", up=("Максимум за первую минуту", "Через час", "Через сутки"), down=("Минимум за первую минуту", "Через час", "Через сутки")),
+    "zh-CN": dict(state="**共 {n} 条公告**，最新一条为 {newest} UTC。更新于 {today}。", date="日期（UTC）", coin="币", market="市场", won="韩元市场", yes="是", no="否",
+                  up=("第一分钟最高", "一小时后", "一天后"), down=("第一分钟最低", "一小时后", "一天后")),
+    "es": dict(state="**{n} anuncios**, el más reciente del {newest} UTC. Actualizado el {today}.", date="Fecha (UTC)", coin="Moneda", market="Mercado", won="Mercado en wones", yes="sí", no="no",
+               up=("Máximo en el primer minuto", "Tras una hora", "Tras un día"), down=("Mínimo en el primer minuto", "Tras una hora", "Tras un día")),
+    "tr": dict(state="**{n} duyuru**, en yenisi {newest} UTC. Güncelleme: {today}.", date="Tarih (UTC)", coin="Coin", market="Piyasa", won="Won piyasası", yes="evet", no="hayır",
+               up=("İlk dakikada en yüksek", "Bir saat sonra", "Bir gün sonra"), down=("İlk dakikada en düşük", "Bir saat sonra", "Bir gün sonra")),
+    "id": dict(state="**{n} pengumuman**, yang terbaru {newest} UTC. Diperbarui {today}.", date="Tanggal (UTC)", coin="Koin", market="Pasar", won="Pasar won", yes="ya", no="tidak",
+               up=("Tertinggi di menit pertama", "Setelah satu jam", "Setelah satu hari"), down=("Terendah di menit pertama", "Setelah satu jam", "Setelah satu hari")),
+    "vi": dict(state="**{n} thông báo**, mới nhất lúc {newest} UTC. Cập nhật {today}.", date="Ngày (UTC)", coin="Coin", market="Thị trường", won="Cặp KRW", yes="có", no="không",
+               up=("Cao nhất trong phút đầu", "Sau một giờ", "Sau một ngày"), down=("Thấp nhất trong phút đầu", "Sau một giờ", "Sau một ngày")),
+    "ko": dict(state="**공지 {n}건**, 최신 공지 {newest} UTC. {today} 갱신.", date="날짜 (UTC)", coin="코인", market="마켓", won="원화 마켓", yes="예", no="아니요",
+               up=("첫 1분 최고", "1시간 후", "하루 후"), down=("첫 1분 최저", "1시간 후", "하루 후")),
+}
+
+
+def pct(v: str, lang: str) -> str:
+    """+29.5%; Turkish +%29,5; Indonesian and Vietnamese +29,5%. Never "minus zero"."""
+    if v == "":
+        return ""
+    s = f"{round(float(v), 1) + 0.0:+.1f}"
+    if lang in ("tr", "id", "vi"):
+        s = s.replace(".", ",")
+    return f"{s[0]}%{s[1:]}" if lang == "tr" else f"{s}%"
+
+
+def coin_table(rows: list[dict], kind: str, lang: str) -> str:
+    """The newest coins of a list, each date leading to its page."""
+    w, won = WORDS[lang], any(r["won_market"] for r in rows)
+    out = [f"| {w['date']} | {w['coin']} | {w['won'] if won else w['market']} | " + " | ".join(w["up" if kind == "listing" else "down"]) + " |", "|---|---|---|---|---|---|"]
+    for r in rows[:SHOWN]:
+        m = re.fullmatch(r"https://ticklisting\.com/(listings/[a-z0-9-]+/)", r["page_url"])
+        day = r["announced_at"][:10]
+        date = f"[{day}](https://ticklisting.com/{lang[:2] + '/' if lang else ''}{m.group(1)})" if m else day
+        third = {"yes": w["yes"], "no": w["no"]}.get(r["won_market"], "") if won else cell(r["market"])
+        out.append(f"| {date} | {cell(r['coin'])} | {third} | " + " | ".join(pct(r[c], lang) for c in PRICES) + " |")
+    return "\n".join(out)
+
+
 def put(readme: str, name: str, body: str) -> str:
     new, n = re.subn(rf"(<!-- {name} -->\n).*?(<!-- /{name} -->)", lambda m: f"{m.group(1)}{body}\n{m.group(2)}", readme, flags=re.S)
     if n != 1:
@@ -142,16 +218,23 @@ def main() -> None:
     if moves is not None:
         keep("moves.csv", moves, MOVES, 300, 0.8)  # twelve months: a busy month may leave it
     priced = rows_of((HERE / "data" / "moves.csv").read_text(encoding="utf-8"), MOVES)
-    readme = HERE / "README.md"
-    s = readme.read_text(encoding="utf-8")
+    lists = {place: (kind, coins_of(rows, priced, venue, kind)) for _, venue, kind, place in LISTS}
+    for name, _, _, place in LISTS:
+        (HERE / "data" / name).write_text(list_csv(lists[place][1]), encoding="utf-8", newline="")
     now = datetime.now(timezone.utc)
-    newest = max(r["announced_at"] for r in rows)
-    s = put(s, "state", f"**{len(rows):,} posts**, the newest of {newest[:16].replace('T', ' ')} UTC. Updated {now.day} {now:%B %Y}.")
-    s = put(s, "prices", price_table(priced))
-    s = put(s, "listings", table(rows, "listing"))
-    s = put(s, "delistings", table(rows, "delisting"))
-    s = put(s, "counts", counts(rows))
-    readme.write_text(s, encoding="utf-8")
+    newest = max(r["announced_at"] for r in rows)[:16].replace("T", " ")
+    for readme in sorted(HERE.glob("README*.md")):
+        lang = readme.name[len("README"):-len(".md")].lstrip(".")
+        s = readme.read_text(encoding="utf-8")
+        s = put(s, "state", WORDS[lang]["state"].format(n=f"{len(rows):,}" if not lang else len(rows), newest=newest, today=now.date().isoformat() if lang else f"{now.day} {now:%B %Y}"))
+        for place, (kind, coins) in lists.items():
+            s = put(s, place, coin_table(coins, kind, lang))
+        if not lang:
+            s = put(s, "prices", price_table(priced))
+            s = put(s, "listings", table(rows, "listing"))
+            s = put(s, "delistings", table(rows, "delisting"))
+            s = put(s, "counts", counts(rows))
+        readme.write_text(s, encoding="utf-8")
     print(f"{len(rows)} rows, {before} before")
 
 
