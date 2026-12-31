@@ -5,7 +5,7 @@ price did in the first minute, five minutes, hour and day. Renewed every day. Ke
 and trades them on your own exchange account, from a trading server that it rents, sets up and runs for you.
 
 <!-- state -->
-**4,634 posts**, the newest of 2026-12-29 05:30 UTC. Updated 30 December 2026.
+**4,634 posts**, the newest of 2026-12-29 05:30 UTC. Updated 31 December 2026.
 <!-- /state -->
 
 ## How much does a coin rise after a listing?
