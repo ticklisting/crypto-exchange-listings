@@ -7,7 +7,7 @@
 三份现成的列表：[`data/upbit-listings.csv`](data/upbit-listings.csv) 是 Upbit 自 2020 年以来的上币，[`data/binance-delistings.csv`](data/binance-delistings.csv) 是 Binance 自 2020 年以来的下架，[`data/binance-listings.csv`](data/binance-listings.csv) 是 Binance 自 2020 年以来的新币上线。完整档案从 2017 年开始。
 
 <!-- state -->
-**共 4637 条公告**，最新一条为 2026-12-31 04:27 UTC。更新于 2026-12-31。
+**共 4702 条公告**，最新一条为 2026-12-31 07:00 UTC。更新于 2027-01-01。
 <!-- /state -->
 
 数据由 [TickListing](https://ticklisting.com/zh/listings/) 维护：该服务检测上币，并在你自己的交易所账户上交易，服务器已包含在套餐里。Telegram 提醒免费：[@ticklisting_bot](https://t.me/ticklisting_bot)。
@@ -20,8 +20,8 @@
 | 日期（UTC） | 币 | 韩元市场 | 第一分钟最高 | 一小时后 | 一天后 |
 |---|---|---|---|---|---|
 | [2026-12-31](https://ticklisting.com/zh/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | USDGO | 是 |  |  |  |
-| [2026-12-31](https://ticklisting.com/zh/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | 否 | +23.2% | +7.2% |  |
-| [2026-12-31](https://ticklisting.com/zh/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | 否 | +15.0% | +3.0% |  |
+| [2026-12-31](https://ticklisting.com/zh/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | 否 | +23.2% | +7.2% | -0.2% |
+| [2026-12-31](https://ticklisting.com/zh/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | 否 | +15.0% | +3.0% | +16.1% |
 | [2026-12-29](https://ticklisting.com/zh/listings/upbit-listing-spot-icnt-2026-12-29/) | ICNT | 是 | +37.1% | +10.9% | +20.5% |
 | [2026-12-29](https://ticklisting.com/zh/listings/upbit-listing-spot-frax-magma-2026-12-29/) | MAGMA | 否 | +8.6% | +2.1% | +363.8% |
 | [2026-12-29](https://ticklisting.com/zh/listings/upbit-listing-spot-frax-magma-2026-12-29/) | FRAX | 否 | +5.9% | -10.8% | -32.2% |
@@ -69,6 +69,10 @@
 | [2026-08-20](https://ticklisting.com/zh/listings/binance-delisting-spot-icx-scrt-storj-2026-08-20/) | STORJ | spot | -11.3% | +0.5% | -1.0% |
 | [2026-08-03](https://ticklisting.com/zh/listings/binance-delisting-spot-acx-hft-pivx-pyr-2more-76dd9b7f-2026-08-03/) | ACX | spot | -16.7% | -11.0% | -1.1% |
 <!-- /binance -->
+
+<!-- caution -->
+**Upbit 警示币种**：最近十二个月，Upbit 对 47 个币发出了警示：其中 33 个已宣布终止交易，10 个已解除警示，4 个仍在审查中（TAO、APE、0G、KAVA）。[Upbit 发出警示之后会怎样](https://ticklisting.com/zh/answers/upbit-caution/?src=github)
+<!-- /caution -->
 
 ## Binance（币安）新币上线：日期及之后的价格
 

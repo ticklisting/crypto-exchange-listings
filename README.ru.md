@@ -7,7 +7,7 @@
 Три готовых списка: [`data/upbit-listings.csv`](data/upbit-listings.csv), листинги Upbit с 2020 года, [`data/binance-delistings.csv`](data/binance-delistings.csv), делистинги Binance с 2020 года, и [`data/binance-listings.csv`](data/binance-listings.csv), новые листинги Binance с 2020 года. Весь архив начинается с 2017 года.
 
 <!-- state -->
-**Записей: 4637**, последняя от 2026-12-31 04:27 UTC. Обновлено 2026-12-31.
+**Записей: 4702**, последняя от 2026-12-31 07:00 UTC. Обновлено 2027-01-01.
 <!-- /state -->
 
 Данные ведёт [TickListing](https://ticklisting.com/ru/listings/): сервис замечает листинги и торгует на них через ваш биржевой аккаунт, сервер входит в тариф. Уведомления в Telegram бесплатны: [@ticklisting_bot](https://t.me/ticklisting_bot).
@@ -20,8 +20,8 @@
 | Дата (UTC) | Монета | Рынок к воне | Максимум за первую минуту | Через час | Через сутки |
 |---|---|---|---|---|---|
 | [2026-12-31](https://ticklisting.com/ru/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | USDGO | да |  |  |  |
-| [2026-12-31](https://ticklisting.com/ru/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | нет | +23.2% | +7.2% |  |
-| [2026-12-31](https://ticklisting.com/ru/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | нет | +15.0% | +3.0% |  |
+| [2026-12-31](https://ticklisting.com/ru/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | нет | +23.2% | +7.2% | -0.2% |
+| [2026-12-31](https://ticklisting.com/ru/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | нет | +15.0% | +3.0% | +16.1% |
 | [2026-12-29](https://ticklisting.com/ru/listings/upbit-listing-spot-icnt-2026-12-29/) | ICNT | да | +37.1% | +10.9% | +20.5% |
 | [2026-12-29](https://ticklisting.com/ru/listings/upbit-listing-spot-frax-magma-2026-12-29/) | MAGMA | нет | +8.6% | +2.1% | +363.8% |
 | [2026-12-29](https://ticklisting.com/ru/listings/upbit-listing-spot-frax-magma-2026-12-29/) | FRAX | нет | +5.9% | -10.8% | -32.2% |
@@ -69,6 +69,10 @@
 | [2026-08-20](https://ticklisting.com/ru/listings/binance-delisting-spot-icx-scrt-storj-2026-08-20/) | STORJ | spot | -11.3% | +0.5% | -1.0% |
 | [2026-08-03](https://ticklisting.com/ru/listings/binance-delisting-spot-acx-hft-pivx-pyr-2more-76dd9b7f-2026-08-03/) | ACX | spot | -16.7% | -11.0% | -1.1% |
 <!-- /binance -->
+
+<!-- caution -->
+**Предупреждения Upbit**: Монет, получивших предупреждение Upbit за последние двенадцать месяцев: 47. Из них объявлен конец торгов: 33, предупреждение снято: 10, ещё на проверке: 4 (TAO, APE, 0G, KAVA). [Что бывает после предупреждения Upbit](https://ticklisting.com/ru/answers/upbit-caution/?src=github)
+<!-- /caution -->
 
 ## Новые листинги Binance: дата и цена после объявления
 

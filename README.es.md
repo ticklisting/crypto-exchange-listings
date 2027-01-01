@@ -7,7 +7,7 @@
 Tres listas preparadas para usar: [`data/upbit-listings.csv`](data/upbit-listings.csv), los listados de Upbit desde 2020; [`data/binance-delistings.csv`](data/binance-delistings.csv), los deslistados de Binance desde 2020; y [`data/binance-listings.csv`](data/binance-listings.csv), los nuevos listados de Binance desde 2020. El archivo completo empieza en 2017.
 
 <!-- state -->
-**4637 anuncios**, el más reciente del 2026-12-31 04:27 UTC. Actualizado el 2026-12-31.
+**4702 anuncios**, el más reciente del 2026-12-31 07:00 UTC. Actualizado el 2027-01-01.
 <!-- /state -->
 
 Lo mantiene [TickListing](https://ticklisting.com/es/listings/), un servicio que detecta los listados y los opera en tu propia cuenta del exchange, con el servidor incluido. Las alertas en Telegram son gratis: [@ticklisting_bot](https://t.me/ticklisting_bot).
@@ -20,8 +20,8 @@ Las últimas veinte monedas, comparadas con la última operación antes del anun
 | Fecha (UTC) | Moneda | Mercado en wones | Máximo en el primer minuto | Tras una hora | Tras un día |
 |---|---|---|---|---|---|
 | [2026-12-31](https://ticklisting.com/es/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | USDGO | sí |  |  |  |
-| [2026-12-31](https://ticklisting.com/es/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | no | +23.2% | +7.2% |  |
-| [2026-12-31](https://ticklisting.com/es/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | no | +15.0% | +3.0% |  |
+| [2026-12-31](https://ticklisting.com/es/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | no | +23.2% | +7.2% | -0.2% |
+| [2026-12-31](https://ticklisting.com/es/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | no | +15.0% | +3.0% | +16.1% |
 | [2026-12-29](https://ticklisting.com/es/listings/upbit-listing-spot-icnt-2026-12-29/) | ICNT | sí | +37.1% | +10.9% | +20.5% |
 | [2026-12-29](https://ticklisting.com/es/listings/upbit-listing-spot-frax-magma-2026-12-29/) | MAGMA | no | +8.6% | +2.1% | +363.8% |
 | [2026-12-29](https://ticklisting.com/es/listings/upbit-listing-spot-frax-magma-2026-12-29/) | FRAX | no | +5.9% | -10.8% | -32.2% |
@@ -69,6 +69,10 @@ Las últimas veinte monedas. `spot` son pares al contado y `perp`, el futuro per
 | [2026-08-20](https://ticklisting.com/es/listings/binance-delisting-spot-icx-scrt-storj-2026-08-20/) | STORJ | spot | -11.3% | +0.5% | -1.0% |
 | [2026-08-03](https://ticklisting.com/es/listings/binance-delisting-spot-acx-hft-pivx-pyr-2more-76dd9b7f-2026-08-03/) | ACX | spot | -16.7% | -11.0% | -1.1% |
 <!-- /binance -->
+
+<!-- caution -->
+**Monedas con aviso en Upbit**: En los últimos doce meses, Upbit puso un aviso a 47 monedas. Fin de la negociación anunciado: 33; aviso retirado: 10; aún en revisión: 4 (TAO, APE, 0G, KAVA). [Qué pasa después de un aviso de Upbit](https://ticklisting.com/es/answers/upbit-caution/?src=github)
+<!-- /caution -->
 
 ## Nuevos listados de Binance: fecha y precio tras el anuncio
 

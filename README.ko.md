@@ -7,7 +7,7 @@
 바로 쓸 수 있는 목록이 세 가지 있습니다. [`data/upbit-listings.csv`](data/upbit-listings.csv)는 2020년 이후 업비트 상장 코인 목록, [`data/binance-delistings.csv`](data/binance-delistings.csv)는 2020년 이후 바이낸스 상장폐지 코인 목록, [`data/binance-listings.csv`](data/binance-listings.csv)는 2020년 이후 바이낸스 신규 상장 코인 목록입니다. 전체 기록은 2017년부터 시작합니다.
 
 <!-- state -->
-**공지 4637건**, 최신 공지 2026-12-31 04:27 UTC. 2026-12-31 갱신.
+**공지 4702건**, 최신 공지 2026-12-31 07:00 UTC. 2027-01-01 갱신.
 <!-- /state -->
 
 이 데이터는 거래소 상장 공지를 감지해 알려 드리는 [TickListing](https://ticklisting.com/ko/listings/)이 관리합니다. 텔레그램 알림은 무료입니다: [@ticklisting_bot](https://t.me/ticklisting_bot).
@@ -20,8 +20,8 @@
 | 날짜 (UTC) | 코인 | 원화 마켓 | 첫 1분 최고 | 1시간 후 | 하루 후 |
 |---|---|---|---|---|---|
 | [2026-12-31](https://ticklisting.com/ko/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | USDGO | 예 |  |  |  |
-| [2026-12-31](https://ticklisting.com/ko/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | 아니요 | +23.2% | +7.2% |  |
-| [2026-12-31](https://ticklisting.com/ko/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | 아니요 | +15.0% | +3.0% |  |
+| [2026-12-31](https://ticklisting.com/ko/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | 아니요 | +23.2% | +7.2% | -0.2% |
+| [2026-12-31](https://ticklisting.com/ko/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | 아니요 | +15.0% | +3.0% | +16.1% |
 | [2026-12-29](https://ticklisting.com/ko/listings/upbit-listing-spot-icnt-2026-12-29/) | ICNT | 예 | +37.1% | +10.9% | +20.5% |
 | [2026-12-29](https://ticklisting.com/ko/listings/upbit-listing-spot-frax-magma-2026-12-29/) | MAGMA | 아니요 | +8.6% | +2.1% | +363.8% |
 | [2026-12-29](https://ticklisting.com/ko/listings/upbit-listing-spot-frax-magma-2026-12-29/) | FRAX | 아니요 | +5.9% | -10.8% | -32.2% |
@@ -69,6 +69,10 @@
 | [2026-08-20](https://ticklisting.com/ko/listings/binance-delisting-spot-icx-scrt-storj-2026-08-20/) | STORJ | spot | -11.3% | +0.5% | -1.0% |
 | [2026-08-03](https://ticklisting.com/ko/listings/binance-delisting-spot-acx-hft-pivx-pyr-2more-76dd9b7f-2026-08-03/) | ACX | spot | -16.7% | -11.0% | -1.1% |
 <!-- /binance -->
+
+<!-- caution -->
+**업비트 거래 유의 종목**: 최근 12개월 동안 업비트가 거래 유의 종목으로 지정한 코인은 47개입니다. 거래지원 종료 공지: 33개, 유의 지정 해제: 10개, 심사 중: 4개(TAO, APE, 0G, KAVA). [업비트 유의 종목 지정 후에는 어떻게 되나요](https://ticklisting.com/ko/answers/upbit-caution/?src=github)
+<!-- /caution -->
 
 ## 바이낸스 신규 상장 코인: 날짜와 공지 후 가격
 

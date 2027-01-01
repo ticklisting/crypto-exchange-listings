@@ -11,7 +11,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from statistics import median
 
@@ -156,6 +156,46 @@ WORDS = {
 }
 
 
+# what became of the coins Upbit put under caution, in every README's language. {list} only where some are open
+CAUTION = {
+    "": ("Upbit under caution", "In the last twelve months Upbit put {n} coins under caution. For {ended} of them it has announced the end of trading, for {lifted} it lifted the caution; still under review: {open}{list}.", "What happens after Upbit puts a coin under caution"),
+    "ru": ("Предупреждения Upbit", "Монет, получивших предупреждение Upbit за последние двенадцать месяцев: {n}. Из них объявлен конец торгов: {ended}, предупреждение снято: {lifted}, ещё на проверке: {open}{list}.", "Что бывает после предупреждения Upbit"),
+    "zh-CN": ("Upbit 警示币种", "最近十二个月，Upbit 对 {n} 个币发出了警示：其中 {ended} 个已宣布终止交易，{lifted} 个已解除警示，{open} 个仍在审查中{list}。", "Upbit 发出警示之后会怎样"),
+    "es": ("Monedas con aviso en Upbit", "En los últimos doce meses, Upbit puso un aviso a {n} monedas. Fin de la negociación anunciado: {ended}; aviso retirado: {lifted}; aún en revisión: {open}{list}.", "Qué pasa después de un aviso de Upbit"),
+    "tr": ("Upbit uyarıları", "Son on iki ayda Upbit {n} coin için uyarı yayımladı. İşlemin sona ereceği duyurulan: {ended}; uyarısı kaldırılan: {lifted}; hâlâ incelenen: {open}{list}.", "Upbit uyarısından sonra ne olur"),
+    "id": ("Peringatan Upbit", "Dalam dua belas bulan terakhir, Upbit memberi peringatan pada {n} koin. Akhir trading sudah diumumkan: {ended}; peringatan dicabut: {lifted}; masih ditinjau: {open}{list}.", "Apa yang terjadi setelah peringatan Upbit"),
+    "vi": ("Cảnh báo của Upbit", "Trong mười hai tháng qua, Upbit đã đưa {n} coin vào diện cảnh báo. Đã thông báo ngừng giao dịch: {ended}; đã gỡ cảnh báo: {lifted}; vẫn đang xem xét: {open}{list}.", "Điều gì xảy ra sau cảnh báo của Upbit"),
+    "ko": ("업비트 거래 유의 종목", "최근 12개월 동안 업비트가 거래 유의 종목으로 지정한 코인은 {n}개입니다. 거래지원 종료 공지: {ended}개, 유의 지정 해제: {lifted}개, 심사 중: {open}개{list}.", "업비트 유의 종목 지정 후에는 어떻게 되나요"),
+}
+
+
+def cautions(rows: list[dict]) -> dict:
+    """Each coin once, with its first caution of the twelve months before the newest post; a delisting announced later counts before a lifted caution."""
+    mine = sorted((r for r in rows if r["venue"] == "upbit"), key=lambda r: r["announced_at"])
+    day = lambda r: datetime.fromisoformat(r["announced_at"].replace("Z", "+00:00"))  # noqa: E731
+    newest = max((day(r) for r in rows), default=None)
+    first: dict[str, datetime] = {}
+    for r in mine:
+        if r["kind"] == "delisting-watch" and day(r) > newest - timedelta(days=365):
+            for coin in r["tickers"].split():
+                first.setdefault(coin, day(r))
+    has = lambda coin, kind: any(r["kind"] == kind and coin in r["tickers"].split() and day(r) > first[coin] for r in mine)  # noqa: E731
+    ended = {c for c in first if has(c, "delisting")}
+    lifted = {c for c in first if c not in ended and has(c, "watch-lifted")}
+    return {"n": len(first), "ended": len(ended), "lifted": len(lifted), "open": sorted((c for c in first if c not in ended | lifted), key=lambda c: first[c], reverse=True)}
+
+
+def caution_line(c: dict, lang: str) -> str:
+    """One paragraph with the link to the page that keeps the list."""
+    head, text, more = CAUTION[lang]
+    names = "、".join(c["open"]) if lang == "zh-CN" else ", ".join(c["open"])
+    listed = "" if not c["open"] or len(c["open"]) > 12 else f"（{cell(names)}）" if lang == "zh-CN" else f"{'' if lang == 'ko' else ' '}({cell(names)})"
+    page = f"https://ticklisting.com/{lang[:2] + '/' if lang else ''}answers/upbit-caution/?src=github"
+    colon, gap = ("：", "") if lang == "zh-CN" else (":", " ")
+    said = text.format(n=c["n"], ended=c["ended"], lifted=c["lifted"], open=len(c["open"]), list=listed)
+    return f"**{head}**{colon}{gap}{said}{gap}[{more}]({page})"
+
+
 def pct(v: str, lang: str) -> str:
     """+29.5%; Turkish +%29,5; Indonesian and Vietnamese +29,5%. Never "minus zero"."""
     if v == "":
@@ -221,6 +261,7 @@ def main() -> None:
     lists = {place: (kind, coins_of(rows, priced, venue, kind)) for _, venue, kind, place in LISTS}
     for name, _, _, place in LISTS:
         (HERE / "data" / name).write_text(list_csv(lists[place][1]), encoding="utf-8", newline="")
+    caution = cautions(rows)
     now = datetime.now(timezone.utc)
     newest = max(r["announced_at"] for r in rows)[:16].replace("T", " ")
     for readme in sorted(HERE.glob("README*.md")):
@@ -229,6 +270,7 @@ def main() -> None:
         s = put(s, "state", WORDS[lang]["state"].format(n=f"{len(rows):,}" if not lang else len(rows), newest=newest, today=now.date().isoformat() if lang else f"{now.day} {now:%B %Y}"))
         for place, (kind, coins) in lists.items():
             s = put(s, place, coin_table(coins, kind, lang))
+        s = put(s, "caution", caution_line(caution, lang))
         if not lang:
             s = put(s, "prices", price_table(priced))
             s = put(s, "listings", table(rows, "listing"))

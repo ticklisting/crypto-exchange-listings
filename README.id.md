@@ -7,7 +7,7 @@
 Tiga daftar siap pakai: [`data/upbit-listings.csv`](data/upbit-listings.csv), listing Upbit sejak 2020; [`data/binance-delistings.csv`](data/binance-delistings.csv), delisting Binance sejak 2020; dan [`data/binance-listings.csv`](data/binance-listings.csv), listing baru Binance sejak 2020. Arsip lengkapnya mulai dari 2017.
 
 <!-- state -->
-**4637 pengumuman**, yang terbaru 2026-12-31 04:27 UTC. Diperbarui 2026-12-31.
+**4702 pengumuman**, yang terbaru 2026-12-31 07:00 UTC. Diperbarui 2027-01-01.
 <!-- /state -->
 
 Data ini dikelola [TickListing](https://ticklisting.com/id/listings/), layanan yang mendeteksi listing dan melakukan trading di akun exchange Anda sendiri, server sudah termasuk. Notifikasi di Telegram gratis: [@ticklisting_bot](https://t.me/ticklisting_bot).
@@ -20,8 +20,8 @@ Dua puluh koin terakhir, dibandingkan dengan transaksi terakhir sebelum pengumum
 | Tanggal (UTC) | Koin | Pasar won | Tertinggi di menit pertama | Setelah satu jam | Setelah satu hari |
 |---|---|---|---|---|---|
 | [2026-12-31](https://ticklisting.com/id/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | USDGO | ya |  |  |  |
-| [2026-12-31](https://ticklisting.com/id/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | tidak | +23,2% | +7,2% |  |
-| [2026-12-31](https://ticklisting.com/id/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | tidak | +15,0% | +3,0% |  |
+| [2026-12-31](https://ticklisting.com/id/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | tidak | +23,2% | +7,2% | -0,2% |
+| [2026-12-31](https://ticklisting.com/id/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | tidak | +15,0% | +3,0% | +16,1% |
 | [2026-12-29](https://ticklisting.com/id/listings/upbit-listing-spot-icnt-2026-12-29/) | ICNT | ya | +37,1% | +10,9% | +20,5% |
 | [2026-12-29](https://ticklisting.com/id/listings/upbit-listing-spot-frax-magma-2026-12-29/) | MAGMA | tidak | +8,6% | +2,1% | +363,8% |
 | [2026-12-29](https://ticklisting.com/id/listings/upbit-listing-spot-frax-magma-2026-12-29/) | FRAX | tidak | +5,9% | -10,8% | -32,2% |
@@ -69,6 +69,10 @@ Dua puluh koin terakhir. `spot` adalah pasangan spot, `perp` adalah futures perp
 | [2026-08-20](https://ticklisting.com/id/listings/binance-delisting-spot-icx-scrt-storj-2026-08-20/) | STORJ | spot | -11,3% | +0,5% | -1,0% |
 | [2026-08-03](https://ticklisting.com/id/listings/binance-delisting-spot-acx-hft-pivx-pyr-2more-76dd9b7f-2026-08-03/) | ACX | spot | -16,7% | -11,0% | -1,1% |
 <!-- /binance -->
+
+<!-- caution -->
+**Peringatan Upbit**: Dalam dua belas bulan terakhir, Upbit memberi peringatan pada 47 koin. Akhir trading sudah diumumkan: 33; peringatan dicabut: 10; masih ditinjau: 4 (TAO, APE, 0G, KAVA). [Apa yang terjadi setelah peringatan Upbit](https://ticklisting.com/id/answers/upbit-caution/?src=github)
+<!-- /caution -->
 
 ## Listing baru Binance: tanggal dan harga sesudahnya
 

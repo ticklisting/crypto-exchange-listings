@@ -7,7 +7,7 @@
 Hazır üç liste: [`data/upbit-listings.csv`](data/upbit-listings.csv), 2020’den beri Upbit listelemeleri; [`data/binance-delistings.csv`](data/binance-delistings.csv), 2020’den beri Binance delist listesi; [`data/binance-listings.csv`](data/binance-listings.csv), 2020’den beri yeni Binance listelemeleri. Arşivin tamamı 2017’de başlar.
 
 <!-- state -->
-**4637 duyuru**, en yenisi 2026-12-31 04:27 UTC. Güncelleme: 2026-12-31.
+**4702 duyuru**, en yenisi 2026-12-31 07:00 UTC. Güncelleme: 2027-01-01.
 <!-- /state -->
 
 Verileri [TickListing](https://ticklisting.com/tr/listings/) tutar: listelemeleri tespit eden ve kendi borsa hesabınızda işlem yapan, sunucusu plana dahil bir hizmet. Telegram bildirimleri ücretsizdir: [@ticklisting_bot](https://t.me/ticklisting_bot).
@@ -20,8 +20,8 @@ Son yirmi coin; fiyat, duyurudan önceki son işlemle karşılaştırılır. İl
 | Tarih (UTC) | Coin | Won piyasası | İlk dakikada en yüksek | Bir saat sonra | Bir gün sonra |
 |---|---|---|---|---|---|
 | [2026-12-31](https://ticklisting.com/tr/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | USDGO | evet |  |  |  |
-| [2026-12-31](https://ticklisting.com/tr/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | hayır | +%23,2 | +%7,2 |  |
-| [2026-12-31](https://ticklisting.com/tr/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | hayır | +%15,0 | +%3,0 |  |
+| [2026-12-31](https://ticklisting.com/tr/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | hayır | +%23,2 | +%7,2 | -%0,2 |
+| [2026-12-31](https://ticklisting.com/tr/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | hayır | +%15,0 | +%3,0 | +%16,1 |
 | [2026-12-29](https://ticklisting.com/tr/listings/upbit-listing-spot-icnt-2026-12-29/) | ICNT | evet | +%37,1 | +%10,9 | +%20,5 |
 | [2026-12-29](https://ticklisting.com/tr/listings/upbit-listing-spot-frax-magma-2026-12-29/) | MAGMA | hayır | +%8,6 | +%2,1 | +%363,8 |
 | [2026-12-29](https://ticklisting.com/tr/listings/upbit-listing-spot-frax-magma-2026-12-29/) | FRAX | hayır | +%5,9 | -%10,8 | -%32,2 |
@@ -69,6 +69,10 @@ Son yirmi coin. `spot` spot pariteleri, `perp` sürekli vadeli sözleşmeyi gös
 | [2026-08-20](https://ticklisting.com/tr/listings/binance-delisting-spot-icx-scrt-storj-2026-08-20/) | STORJ | spot | -%11,3 | +%0,5 | -%1,0 |
 | [2026-08-03](https://ticklisting.com/tr/listings/binance-delisting-spot-acx-hft-pivx-pyr-2more-76dd9b7f-2026-08-03/) | ACX | spot | -%16,7 | -%11,0 | -%1,1 |
 <!-- /binance -->
+
+<!-- caution -->
+**Upbit uyarıları**: Son on iki ayda Upbit 47 coin için uyarı yayımladı. İşlemin sona ereceği duyurulan: 33; uyarısı kaldırılan: 10; hâlâ incelenen: 4 (TAO, APE, 0G, KAVA). [Upbit uyarısından sonra ne olur](https://ticklisting.com/tr/answers/upbit-caution/?src=github)
+<!-- /caution -->
 
 ## Yeni Binance listelemeleri: tarih ve duyuru sonrası fiyat
 

@@ -7,7 +7,7 @@
 Ba danh sách làm sẵn: [`data/upbit-listings.csv`](data/upbit-listings.csv), các coin Upbit niêm yết từ năm 2020; [`data/binance-delistings.csv`](data/binance-delistings.csv), danh sách hủy niêm yết của Binance từ năm 2020; và [`data/binance-listings.csv`](data/binance-listings.csv), coin mới niêm yết trên Binance từ năm 2020. Toàn bộ kho dữ liệu bắt đầu từ năm 2017.
 
 <!-- state -->
-**4637 thông báo**, mới nhất lúc 2026-12-31 04:27 UTC. Cập nhật 2026-12-31.
+**4702 thông báo**, mới nhất lúc 2026-12-31 07:00 UTC. Cập nhật 2027-01-01.
 <!-- /state -->
 
 Dữ liệu do [TickListing](https://ticklisting.com/vi/listings/) duy trì. Đây là dịch vụ phát hiện coin mới niêm yết và giao dịch bằng chính tài khoản sàn của bạn, đã gồm máy chủ. Thông báo trên Telegram miễn phí: [@ticklisting_bot](https://t.me/ticklisting_bot).
@@ -20,8 +20,8 @@ Hai mươi coin gần nhất, so với giao dịch cuối cùng trước thông 
 | Ngày (UTC) | Coin | Cặp KRW | Cao nhất trong phút đầu | Sau một giờ | Sau một ngày |
 |---|---|---|---|---|---|
 | [2026-12-31](https://ticklisting.com/vi/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | USDGO | có |  |  |  |
-| [2026-12-31](https://ticklisting.com/vi/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | không | +23,2% | +7,2% |  |
-| [2026-12-31](https://ticklisting.com/vi/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | không | +15,0% | +3,0% |  |
+| [2026-12-31](https://ticklisting.com/vi/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | không | +23,2% | +7,2% | -0,2% |
+| [2026-12-31](https://ticklisting.com/vi/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | không | +15,0% | +3,0% | +16,1% |
 | [2026-12-29](https://ticklisting.com/vi/listings/upbit-listing-spot-icnt-2026-12-29/) | ICNT | có | +37,1% | +10,9% | +20,5% |
 | [2026-12-29](https://ticklisting.com/vi/listings/upbit-listing-spot-frax-magma-2026-12-29/) | MAGMA | không | +8,6% | +2,1% | +363,8% |
 | [2026-12-29](https://ticklisting.com/vi/listings/upbit-listing-spot-frax-magma-2026-12-29/) | FRAX | không | +5,9% | -10,8% | -32,2% |
@@ -69,6 +69,10 @@ Hai mươi coin gần nhất. `spot` là cặp giao ngay, `perp` là hợp đồ
 | [2026-08-20](https://ticklisting.com/vi/listings/binance-delisting-spot-icx-scrt-storj-2026-08-20/) | STORJ | spot | -11,3% | +0,5% | -1,0% |
 | [2026-08-03](https://ticklisting.com/vi/listings/binance-delisting-spot-acx-hft-pivx-pyr-2more-76dd9b7f-2026-08-03/) | ACX | spot | -16,7% | -11,0% | -1,1% |
 <!-- /binance -->
+
+<!-- caution -->
+**Cảnh báo của Upbit**: Trong mười hai tháng qua, Upbit đã đưa 47 coin vào diện cảnh báo. Đã thông báo ngừng giao dịch: 33; đã gỡ cảnh báo: 10; vẫn đang xem xét: 4 (TAO, APE, 0G, KAVA). [Điều gì xảy ra sau cảnh báo của Upbit](https://ticklisting.com/vi/answers/upbit-caution/?src=github)
+<!-- /caution -->
 
 ## Coin mới niêm yết trên Binance: ngày và giá sau đó
 

@@ -8,7 +8,7 @@ did in the first minute, five minutes, hour and day.**
 Three lists ready to use: [`data/upbit-listings.csv`](data/upbit-listings.csv), Upbit's listings since 2020, [`data/binance-delistings.csv`](data/binance-delistings.csv), Binance's delistings since 2020, and [`data/binance-listings.csv`](data/binance-listings.csv), new listings on Binance since 2020. The whole archive begins in 2017.
 
 <!-- state -->
-**4,637 posts**, the newest of 2026-12-31 04:27 UTC. Updated 31 December 2026.
+**4,702 posts**, the newest of 2026-12-31 07:00 UTC. Updated 1 January 2027.
 <!-- /state -->
 
 Kept by [TickListing](https://ticklisting.com), a service that detects exchange listings and trades them on your own exchange account, from a trading server that it rents, sets up and runs for you.
@@ -22,8 +22,8 @@ The last twenty coins, against the last trade before the notice. An empty cell: 
 | Date (UTC) | Coin | Won market | Highest in the first minute | After an hour | After a day |
 |---|---|---|---|---|---|
 | [2026-12-31](https://ticklisting.com/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | USDGO | yes |  |  |  |
-| [2026-12-31](https://ticklisting.com/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | no | +23.2% | +7.2% |  |
-| [2026-12-31](https://ticklisting.com/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | no | +15.0% | +3.0% |  |
+| [2026-12-31](https://ticklisting.com/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | POPCAT | no | +23.2% | +7.2% | -0.2% |
+| [2026-12-31](https://ticklisting.com/listings/upbit-listing-spot-popcat-turbo-usdgo-2026-12-31/) | TURBO | no | +15.0% | +3.0% | +16.1% |
 | [2026-12-29](https://ticklisting.com/listings/upbit-listing-spot-icnt-2026-12-29/) | ICNT | yes | +37.1% | +10.9% | +20.5% |
 | [2026-12-29](https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/) | MAGMA | no | +8.6% | +2.1% | +363.8% |
 | [2026-12-29](https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/) | FRAX | no | +5.9% | -10.8% | -32.2% |
@@ -71,6 +71,10 @@ The last twenty coins. `spot` means its spot pairs, `perp` the perpetual contrac
 | [2026-08-20](https://ticklisting.com/listings/binance-delisting-spot-icx-scrt-storj-2026-08-20/) | STORJ | spot | -11.3% | +0.5% | -1.0% |
 | [2026-08-03](https://ticklisting.com/listings/binance-delisting-spot-acx-hft-pivx-pyr-2more-76dd9b7f-2026-08-03/) | ACX | spot | -16.7% | -11.0% | -1.1% |
 <!-- /binance -->
+
+<!-- caution -->
+**Upbit under caution**: In the last twelve months Upbit put 47 coins under caution. For 33 of them it has announced the end of trading, for 10 it lifted the caution; still under review: 4 (TAO, APE, 0G, KAVA). [What happens after Upbit puts a coin under caution](https://ticklisting.com/answers/upbit-caution/?src=github)
+<!-- /caution -->
 
 ## New Binance listings: dates and the price after
 
@@ -158,6 +162,7 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 <!-- delistings -->
 | Time (UTC) | Exchange | Coins | Market | Details |
 |---|---|---|---|---|
+| 2026-12-31 07:00 | Bithumb | FLUX, PUMPBTC | spot | [page](https://ticklisting.com/listings/bithumb-delisting-spot-flux-pumpbtc-2026-12-31/) |
 | 2026-12-24 07:00 | Upbit | INIT | spot | [page](https://ticklisting.com/listings/upbit-delisting-spot-init-2026-12-24/) |
 | 2026-12-24 07:00 | Bithumb | INIT | spot | [page](https://ticklisting.com/listings/bithumb-delisting-spot-init-2026-12-24/) |
 | 2026-12-23 19:08 | Coinbase | PNUT, DOLO, A8, HIGH and 1 more | spot | [page](https://ticklisting.com/listings/coinbase-delisting-spot-a8-blur-dolo-high-1more-7d15bb97-2026-12-23/) |
@@ -177,7 +182,6 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 | 2026-12-08 03:00 | Binance | GLMR, GNS, HEI, MOVR | spot | [page](https://ticklisting.com/listings/binance-delisting-spot-glmr-gns-hei-movr-2026-12-08/) |
 | 2026-12-04 07:00 | Bithumb | PYR | spot | [page](https://ticklisting.com/listings/bithumb-delisting-spot-pyr-2026-12-04/) |
 | 2026-12-03 17:05 | Coinbase | AXIS, AST, NOICE, SHDW and 1 more | spot | [page](https://ticklisting.com/listings/coinbase-delisting-spot-ast-axis-honey-noice-1more-e23c1ab7-2026-12-03/) |
-| 2026-11-18 17:05 | Coinbase | CFG | spot | [page](https://ticklisting.com/listings/coinbase-delisting-spot-cfg-2026-11-18/) |
 <!-- /delistings -->
 
 ## Five files
@@ -195,9 +199,9 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 <!-- counts -->
 | Exchange | Listings | Delistings | All posts | First post |
 |---|---|---|---|---|
-| Upbit | 311 | 48 | 425 | 2018-01-30 |
-| Bithumb | 313 | 80 | 588 | 2018-04-03 |
-| Binance | 875 | 96 | 1,832 | 2017-10-16 |
+| Upbit | 311 | 48 | 427 | 2018-01-30 |
+| Bithumb | 313 | 82 | 654 | 2018-04-03 |
+| Binance | 875 | 96 | 1,829 | 2017-10-16 |
 | Binance Alpha | 589 | 14 | 981 | 2025-01-03 |
 | Coinbase | 364 | 35 | 593 | 2018-08-07 |
 | Robinhood | 53 | 0 | 88 | 2024-12-19 |
@@ -249,7 +253,7 @@ print(d[(d.venue == "upbit") & (d.kind == "listing")].sort_values("announced_at"
 
 ## Know before you use it
 
-- It is an archive, not a complete record. Recent years are covered best; for some exchanges older years are thin or missing (Bithumb 2022 and 2023, for example), and Bithumb's cautions (`delisting-watch`) of November 2021 to September 2026 are not in it.
+- It is an archive, not a complete record. Recent years are covered best; for some exchanges older years are thin or missing (Bithumb 2022 and 2023, for example), and Bithumb's cautions (`delisting-watch`) of November 2021 to December 2025 are not in it.
 - Many times are those of the first public report, not the exchange's own clock, so they can be late. `time_from` in `data/moves.csv` says which; `data/archive.csv` does not.
 - Coins are given by ticker. Two different coins can share one, and a coin can change its own.
 - The highest price of a minute is not a price anybody can count on: an order of size gets less. The moves say what the market did, not what a trade made.
