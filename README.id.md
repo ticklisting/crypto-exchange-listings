@@ -7,7 +7,7 @@
 Tiga daftar siap pakai: [`data/upbit-listings.csv`](data/upbit-listings.csv), listing Upbit sejak 2020; [`data/binance-delistings.csv`](data/binance-delistings.csv), delisting Binance sejak 2020; dan [`data/binance-listings.csv`](data/binance-listings.csv), listing baru Binance sejak 2020. Arsip lengkapnya mulai dari 2017.
 
 <!-- state -->
-**4702 pengumuman**, yang terbaru 2026-12-31 07:00 UTC. Diperbarui 2027-01-01.
+**4699 pengumuman**, yang terbaru 2026-12-31 07:00 UTC. Diperbarui 2027-01-02.
 <!-- /state -->
 
 Data ini dikelola [TickListing](https://ticklisting.com/id/listings/), layanan yang mendeteksi listing dan melakukan trading di akun exchange Anda sendiri, server sudah termasuk. Notifikasi di Telegram gratis: [@ticklisting_bot](https://t.me/ticklisting_bot).

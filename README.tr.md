@@ -7,7 +7,7 @@
 Hazır üç liste: [`data/upbit-listings.csv`](data/upbit-listings.csv), 2020’den beri Upbit listelemeleri; [`data/binance-delistings.csv`](data/binance-delistings.csv), 2020’den beri Binance delist listesi; [`data/binance-listings.csv`](data/binance-listings.csv), 2020’den beri yeni Binance listelemeleri. Arşivin tamamı 2017’de başlar.
 
 <!-- state -->
-**4702 duyuru**, en yenisi 2026-12-31 07:00 UTC. Güncelleme: 2027-01-01.
+**4699 duyuru**, en yenisi 2026-12-31 07:00 UTC. Güncelleme: 2027-01-02.
 <!-- /state -->
 
 Verileri [TickListing](https://ticklisting.com/tr/listings/) tutar: listelemeleri tespit eden ve kendi borsa hesabınızda işlem yapan, sunucusu plana dahil bir hizmet. Telegram bildirimleri ücretsizdir: [@ticklisting_bot](https://t.me/ticklisting_bot).

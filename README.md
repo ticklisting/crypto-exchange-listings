@@ -8,7 +8,7 @@ did in the first minute, five minutes, hour and day.**
 Three lists ready to use: [`data/upbit-listings.csv`](data/upbit-listings.csv), Upbit's listings since 2020, [`data/binance-delistings.csv`](data/binance-delistings.csv), Binance's delistings since 2020, and [`data/binance-listings.csv`](data/binance-listings.csv), new listings on Binance since 2020. The whole archive begins in 2017.
 
 <!-- state -->
-**4,702 posts**, the newest of 2026-12-31 07:00 UTC. Updated 1 January 2027.
+**4,699 posts**, the newest of 2026-12-31 07:00 UTC. Updated 2 January 2027.
 <!-- /state -->
 
 Kept by [TickListing](https://ticklisting.com), a service that detects exchange listings and trades them on your own exchange account, from a trading server that it rents, sets up and runs for you.
@@ -201,8 +201,8 @@ The first tenth of a second, second, ten seconds and minute have tables of their
 |---|---|---|---|---|
 | Upbit | 311 | 48 | 427 | 2018-01-30 |
 | Bithumb | 313 | 82 | 654 | 2018-04-03 |
-| Binance | 875 | 96 | 1,829 | 2017-10-16 |
-| Binance Alpha | 589 | 14 | 981 | 2025-01-03 |
+| Binance | 875 | 96 | 1,827 | 2017-10-16 |
+| Binance Alpha | 588 | 14 | 980 | 2025-01-03 |
 | Coinbase | 364 | 35 | 593 | 2018-08-07 |
 | Robinhood | 53 | 0 | 88 | 2024-12-19 |
 | Hyperliquid | 130 | 0 | 130 | 2024-12-10 |

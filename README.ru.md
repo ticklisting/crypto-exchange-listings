@@ -7,7 +7,7 @@
 Три готовых списка: [`data/upbit-listings.csv`](data/upbit-listings.csv), листинги Upbit с 2020 года, [`data/binance-delistings.csv`](data/binance-delistings.csv), делистинги Binance с 2020 года, и [`data/binance-listings.csv`](data/binance-listings.csv), новые листинги Binance с 2020 года. Весь архив начинается с 2017 года.
 
 <!-- state -->
-**Записей: 4702**, последняя от 2026-12-31 07:00 UTC. Обновлено 2027-01-01.
+**Записей: 4699**, последняя от 2026-12-31 07:00 UTC. Обновлено 2027-01-02.
 <!-- /state -->
 
 Данные ведёт [TickListing](https://ticklisting.com/ru/listings/): сервис замечает листинги и торгует на них через ваш биржевой аккаунт, сервер входит в тариф. Уведомления в Telegram бесплатны: [@ticklisting_bot](https://t.me/ticklisting_bot).

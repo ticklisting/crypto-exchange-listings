@@ -7,7 +7,7 @@
 바로 쓸 수 있는 목록이 세 가지 있습니다. [`data/upbit-listings.csv`](data/upbit-listings.csv)는 2020년 이후 업비트 상장 코인 목록, [`data/binance-delistings.csv`](data/binance-delistings.csv)는 2020년 이후 바이낸스 상장폐지 코인 목록, [`data/binance-listings.csv`](data/binance-listings.csv)는 2020년 이후 바이낸스 신규 상장 코인 목록입니다. 전체 기록은 2017년부터 시작합니다.
 
 <!-- state -->
-**공지 4702건**, 최신 공지 2026-12-31 07:00 UTC. 2027-01-01 갱신.
+**공지 4699건**, 최신 공지 2026-12-31 07:00 UTC. 2027-01-02 갱신.
 <!-- /state -->
 
 이 데이터는 거래소 상장 공지를 감지해 알려 드리는 [TickListing](https://ticklisting.com/ko/listings/)이 관리합니다. 텔레그램 알림은 무료입니다: [@ticklisting_bot](https://t.me/ticklisting_bot).

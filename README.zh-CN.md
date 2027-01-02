@@ -7,7 +7,7 @@
 三份现成的列表：[`data/upbit-listings.csv`](data/upbit-listings.csv) 是 Upbit 自 2020 年以来的上币，[`data/binance-delistings.csv`](data/binance-delistings.csv) 是 Binance 自 2020 年以来的下架，[`data/binance-listings.csv`](data/binance-listings.csv) 是 Binance 自 2020 年以来的新币上线。完整档案从 2017 年开始。
 
 <!-- state -->
-**共 4702 条公告**，最新一条为 2026-12-31 07:00 UTC。更新于 2027-01-01。
+**共 4699 条公告**，最新一条为 2026-12-31 07:00 UTC。更新于 2027-01-02。
 <!-- /state -->
 
 数据由 [TickListing](https://ticklisting.com/zh/listings/) 维护：该服务检测上币，并在你自己的交易所账户上交易，服务器已包含在套餐里。Telegram 提醒免费：[@ticklisting_bot](https://t.me/ticklisting_bot)。

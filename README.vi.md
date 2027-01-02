@@ -7,7 +7,7 @@
 Ba danh sách làm sẵn: [`data/upbit-listings.csv`](data/upbit-listings.csv), các coin Upbit niêm yết từ năm 2020; [`data/binance-delistings.csv`](data/binance-delistings.csv), danh sách hủy niêm yết của Binance từ năm 2020; và [`data/binance-listings.csv`](data/binance-listings.csv), coin mới niêm yết trên Binance từ năm 2020. Toàn bộ kho dữ liệu bắt đầu từ năm 2017.
 
 <!-- state -->
-**4702 thông báo**, mới nhất lúc 2026-12-31 07:00 UTC. Cập nhật 2027-01-01.
+**4699 thông báo**, mới nhất lúc 2026-12-31 07:00 UTC. Cập nhật 2027-01-02.
 <!-- /state -->
 
 Dữ liệu do [TickListing](https://ticklisting.com/vi/listings/) duy trì. Đây là dịch vụ phát hiện coin mới niêm yết và giao dịch bằng chính tài khoản sàn của bạn, đã gồm máy chủ. Thông báo trên Telegram miễn phí: [@ticklisting_bot](https://t.me/ticklisting_bot).

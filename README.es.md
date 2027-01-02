@@ -7,7 +7,7 @@
 Tres listas preparadas para usar: [`data/upbit-listings.csv`](data/upbit-listings.csv), los listados de Upbit desde 2020; [`data/binance-delistings.csv`](data/binance-delistings.csv), los deslistados de Binance desde 2020; y [`data/binance-listings.csv`](data/binance-listings.csv), los nuevos listados de Binance desde 2020. El archivo completo empieza en 2017.
 
 <!-- state -->
-**4702 anuncios**, el más reciente del 2026-12-31 07:00 UTC. Actualizado el 2027-01-01.
+**4699 anuncios**, el más reciente del 2026-12-31 07:00 UTC. Actualizado el 2027-01-02.
 <!-- /state -->
 
 Lo mantiene [TickListing](https://ticklisting.com/es/listings/), un servicio que detecta los listados y los opera en tu propia cuenta del exchange, con el servidor incluido. Las alertas en Telegram son gratis: [@ticklisting_bot](https://t.me/ticklisting_bot).
